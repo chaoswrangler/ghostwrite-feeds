@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:07:24.410428+00:00",
+  "generated_at": "2026-12-04T21:26:03.430537+00:00",
   "total_items": 685,
   "cohorts": {
     "threat_research_primary": {
@@ -54,6 +54,12 @@
       "status": "ok",
       "item_count": 10
     },
+    "Microsoft Security Blog": {
+      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10
+    },
     "ESET WeLiveSecurity": {
       "url": "https://www.welivesecurity.com/en/rss/feed/",
       "cohort": "threat_research_primary",
@@ -66,26 +72,14 @@
       "status": "ok",
       "item_count": 10
     },
-    "CrowdStrike": {
-      "url": "https://www.crowdstrike.com/blog/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Microsoft Security Blog": {
-      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
     "Microsoft Threat Intelligence": {
       "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10
     },
-    "Cisco Talos": {
-      "url": "https://feeds.feedburner.com/feedburner/Talos",
+    "Check Point Research": {
+      "url": "https://research.checkpoint.com/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10
@@ -96,27 +90,15 @@
       "status": "ok",
       "item_count": 10
     },
-    "Trend Micro Research": {
-      "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
+    "CrowdStrike": {
+      "url": "https://www.crowdstrike.com/blog/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10
     },
-    "Google Threat Analysis Group": {
-      "url": "https://blog.google/threat-analysis-group/rss/",
+    "Cisco Talos": {
+      "url": "https://feeds.feedburner.com/feedburner/Talos",
       "cohort": "threat_research_primary",
-      "status": "parse_error",
-      "item_count": 0
-    },
-    "Check Point Research": {
-      "url": "https://research.checkpoint.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
-    "PortSwigger Research": {
-      "url": "https://portswigger.net/research/rss",
-      "cohort": "offensive_vulnerability_research",
       "status": "ok",
       "item_count": 10
     },
@@ -126,44 +108,8 @@
       "status": "ok",
       "item_count": 10
     },
-    "SANS Internet Storm Center": {
-      "url": "https://isc.sans.edu/rssfeed_full.xml",
-      "cohort": "government_authoritative",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Google Cloud Threat Intelligence": {
-      "url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Assetnote": {
-      "url": "https://www.assetnote.io/resources/research/rss.xml",
-      "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Sekoia": {
-      "url": "https://blog.sekoia.io/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
-    "watchTowr Labs": {
-      "url": "https://labs.watchtowr.com/rss/",
-      "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Horizon3 Attack Research": {
-      "url": "https://horizon3.ai/feed/",
-      "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Citizen Lab": {
-      "url": "https://citizenlab.ca/feed/",
+    "Trend Micro Research": {
+      "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10
@@ -174,9 +120,63 @@
       "status": "ok",
       "item_count": 10
     },
+    "Citizen Lab": {
+      "url": "https://citizenlab.ca/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10
+    },
+    "SANS Internet Storm Center": {
+      "url": "https://isc.sans.edu/rssfeed_full.xml",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Google Threat Analysis Group": {
+      "url": "https://blog.google/threat-analysis-group/rss/",
+      "cohort": "threat_research_primary",
+      "status": "parse_error",
+      "item_count": 0
+    },
+    "Horizon3 Attack Research": {
+      "url": "https://horizon3.ai/feed/",
+      "cohort": "offensive_vulnerability_research",
+      "status": "parse_error",
+      "item_count": 0
+    },
+    "Assetnote": {
+      "url": "https://www.assetnote.io/resources/research/rss.xml",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 10
+    },
+    "PortSwigger Research": {
+      "url": "https://portswigger.net/research/rss",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 10
+    },
+    "watchTowr Labs": {
+      "url": "https://labs.watchtowr.com/rss/",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Sekoia": {
+      "url": "https://blog.sekoia.io/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10
+    },
     "Exploit-DB": {
       "url": "https://www.exploit-db.com/rss.xml",
       "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Red Canary": {
+      "url": "https://redcanary.com/feed/",
+      "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10
     },
@@ -192,9 +192,9 @@
       "status": "ok",
       "item_count": 10
     },
-    "Red Canary": {
-      "url": "https://redcanary.com/feed/",
-      "cohort": "detection_response_operations",
+    "Google Cloud Threat Intelligence": {
+      "url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
+      "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10
     },
@@ -216,6 +216,18 @@
       "status": "ok",
       "item_count": 10
     },
+    "SpecterOps": {
+      "url": "https://medium.com/feed/specter-ops-posts",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Active Countermeasures": {
+      "url": "https://www.activecountermeasures.com/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10
+    },
     "Trail of Bits": {
       "url": "https://blog.trailofbits.com/feed/",
       "cohort": "offensive_vulnerability_research",
@@ -228,8 +240,8 @@
       "status": "ok",
       "item_count": 10
     },
-    "SpecterOps": {
-      "url": "https://medium.com/feed/specter-ops-posts",
+    "Sysdig": {
+      "url": "https://sysdig.com/feed/",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10
@@ -240,20 +252,14 @@
       "status": "ok",
       "item_count": 10
     },
-    "Google Project Zero": {
-      "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
-      "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 10
-    },
     "Huntress": {
       "url": "https://www.huntress.com/blog/rss.xml",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10
     },
-    "Sysdig": {
-      "url": "https://sysdig.com/feed/",
+    "TrustedSec": {
+      "url": "https://www.trustedsec.com/feed/",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10
@@ -264,15 +270,9 @@
       "status": "ok",
       "item_count": 10
     },
-    "Active Countermeasures": {
-      "url": "https://www.activecountermeasures.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Orca Security Research": {
-      "url": "https://orca.security/resources/blog/feed/",
-      "cohort": "cloud_identity_infrastructure",
+    "Google Project Zero": {
+      "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      "cohort": "offensive_vulnerability_research",
       "status": "ok",
       "item_count": 10
     },
@@ -288,8 +288,14 @@
       "status": "ok",
       "item_count": 10
     },
-    "Wiz Research": {
-      "url": "https://www.wiz.io/feed/rss.xml",
+    "Orca Security Research": {
+      "url": "https://orca.security/resources/blog/feed/",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 10
+    },
+    "GreyNoise": {
+      "url": "https://www.greynoise.io/blog/rss.xml",
       "cohort": "cloud_identity_infrastructure",
       "status": "ok",
       "item_count": 10
@@ -306,27 +312,9 @@
       "status": "ok",
       "item_count": 10
     },
-    "GreyNoise": {
-      "url": "https://www.greynoise.io/blog/rss.xml",
+    "Wiz Research": {
+      "url": "https://www.wiz.io/feed/rss.xml",
       "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Cloudflare Radar": {
-      "url": "https://blog.cloudflare.com/tag/cloudflare-radar/rss/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Embrace the Red": {
-      "url": "https://embracethered.com/blog/index.xml",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 10
-    },
-    "TrustedSec": {
-      "url": "https://www.trustedsec.com/feed/",
-      "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10
     },
@@ -336,32 +324,14 @@
       "status": "parse_error",
       "item_count": 0
     },
-    "Chainalysis": {
-      "url": "https://www.chainalysis.com/blog/feed/",
-      "cohort": "ransomware_ecrime_financial_crime",
+    "Cloudflare Radar": {
+      "url": "https://blog.cloudflare.com/tag/cloudflare-radar/rss/",
+      "cohort": "cloud_identity_infrastructure",
       "status": "ok",
       "item_count": 10
     },
     "Simon Willison": {
       "url": "https://simonwillison.net/atom/everything/",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Google Cloud Security": {
-      "url": "https://cloudblog.withgoogle.com/rss/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 10
-    },
-    "BleepingComputer": {
-      "url": "https://www.bleepingcomputer.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Interconnects": {
-      "url": "https://www.interconnects.ai/feed",
       "cohort": "ai_security_agentic_risk",
       "status": "ok",
       "item_count": 10
@@ -372,9 +342,27 @@
       "status": "ok",
       "item_count": 10
     },
+    "Embrace the Red": {
+      "url": "https://embracethered.com/blog/index.xml",
+      "cohort": "ai_security_agentic_risk",
+      "status": "ok",
+      "item_count": 10
+    },
     "Team Cymru": {
       "url": "https://www.team-cymru.com/post/rss.xml",
       "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Chainalysis": {
+      "url": "https://www.chainalysis.com/blog/feed/",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 10
+    },
+    "BleepingComputer": {
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "cohort": "cyber_news_breach_reporting",
       "status": "ok",
       "item_count": 10
     },
@@ -390,21 +378,15 @@
       "status": "ok",
       "item_count": 10
     },
-    "Coveware": {
-      "url": "https://www.coveware.com/blog?format=rss",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "parse_error",
-      "item_count": 0
-    },
-    "CyberScoop": {
-      "url": "https://cyberscoop.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
+    "Google Cloud Security": {
+      "url": "https://cloudblog.withgoogle.com/rss/",
+      "cohort": "cloud_identity_infrastructure",
       "status": "ok",
       "item_count": 10
     },
-    "Help Net Security": {
-      "url": "https://www.helpnetsecurity.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
+    "Interconnects": {
+      "url": "https://www.interconnects.ai/feed",
+      "cohort": "ai_security_agentic_risk",
       "status": "ok",
       "item_count": 10
     },
@@ -420,6 +402,24 @@
       "status": "ok",
       "item_count": 10
     },
+    "CyberScoop": {
+      "url": "https://cyberscoop.com/feed/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Help Net Security": {
+      "url": "https://www.helpnetsecurity.com/feed/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Coveware": {
+      "url": "https://www.coveware.com/blog?format=rss",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "parse_error",
+      "item_count": 0
+    },
     "AI Snake Oil": {
       "url": "https://www.aisnakeoil.com/feed",
       "cohort": "ai_security_agentic_risk",
@@ -432,6 +432,12 @@
       "status": "ok",
       "item_count": 10
     },
+    "Graham Cluley": {
+      "url": "https://grahamcluley.com/feed/",
+      "cohort": "practitioner_analysis",
+      "status": "ok",
+      "item_count": 10
+    },
     "Schneier on Security": {
       "url": "https://www.schneier.com/feed/atom/",
       "cohort": "practitioner_analysis",
@@ -441,18 +447,6 @@
     "Troy Hunt": {
       "url": "https://www.troyhunt.com/rss/",
       "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Krebs on Security": {
-      "url": "https://krebsonsecurity.com/feed/",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Dark Reading": {
-      "url": "https://www.darkreading.com/rss.xml",
-      "cohort": "cyber_news_breach_reporting",
       "status": "ok",
       "item_count": 10
     },
@@ -480,6 +474,18 @@
       "status": "ok",
       "item_count": 0
     },
+    "Risky Business News": {
+      "url": "https://risky.biz/feeds/risky-business-news/",
+      "cohort": "practitioner_analysis",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Dark Reading": {
+      "url": "https://www.darkreading.com/rss.xml",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 10
+    },
     "Reddit r/msp": {
       "url": "https://www.reddit.com/r/msp/.rss",
       "cohort": "reddit_practitioner_osint",
@@ -498,14 +504,8 @@
       "status": "ok",
       "item_count": 0
     },
-    "Risky Business News": {
-      "url": "https://risky.biz/feeds/risky-business-news/",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Graham Cluley": {
-      "url": "https://grahamcluley.com/feed/",
+    "Krebs on Security": {
+      "url": "https://krebsonsecurity.com/feed/",
       "cohort": "practitioner_analysis",
       "status": "ok",
       "item_count": 10
@@ -525,11 +525,776 @@
     "Just Security": {
       "url": "https://www.justsecurity.org/feed/",
       "cohort": "policy_strategy_geopolitics",
-      "status": "fetch_error",
-      "item_count": 0
+      "status": "ok",
+      "item_count": 10
     }
   },
   "items": [
+    {
+      "source": "The Record",
+      "category": "cyber_news_breach_reporting",
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "published": "2026-12-04T21:00:00+00:00",
+      "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+      "author": ""
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "published": "2026-12-04T20:39:25+00:00",
+      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+      "author": "Nate Nelson"
+    },
+    {
+      "source": "OpenSSF Blog",
+      "category": "ai_security_agentic_risk",
+      "title": "Apply Now: OpenSSF Winter – Spring 2027 Mentorship Opportunities",
+      "link": "https://openssf.org/blog/2026/12/04/apply-now-openssf-winter-spring-2027-mentorship-opportunities/",
+      "published": "2026-12-04T20:37:28+00:00",
+      "summary": "Applications for the OpenSSF Winter–Spring 2027 Mentorship Program are open December 4–17, 2026. Nine open source security projects are seeking mentees for a 12-week program running January 18 to April 9, 2027, applied for through LFX Mentorship.",
+      "author": "OpenSSF"
+    },
+    {
+      "source": "CyberScoop",
+      "category": "cyber_news_breach_reporting",
+      "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
+      "link": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
+      "published": "2026-12-04T19:21:23+00:00",
+      "summary": "<p>VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities. </p>\n<p>The post <a href=\"https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/\">Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+      "author": "Tim Starks"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "published": "2026-12-04T19:18:19+00:00",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "author": "Bill Toulas"
+    },
+    {
+      "source": "Simon Willison",
+      "category": "ai_security_agentic_risk",
+      "title": "November sponsors-only newsletter",
+      "link": "https://simonwillison.net/2026/Dec/4/november/",
+      "published": "2026-12-04T18:48:52+00:00",
+      "summary": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here</a>. This month:</p>\n<ul>\n<li>LLM inflection points at AIE Code Summit</li>\n<li>Engineering impact of LLMs on Lenny's Podcast</li>\n<li>My month of Claude Fable 5.2</li>\n<li>External sandboxing for coding agents</li>\n<li",
+      "author": ""
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "published": "2026-12-04T18:09:49+00:00",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "author": "Lawrence Abrams"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "cloud_identity_infrastructure",
+      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "link": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "published": "2026-12-04T18:03:27+00:00",
+      "summary": "This week we introduced a capability to provide each workload, including each AI agent, a unique identity in AWS Identity and Access Management (IAM) with IAM agent and workload identity. You manage these identities centrally across your organization, and AWS Security Token Service (AWS STS) checks facts about each workload before it issues short-lived credentials. […]",
+      "author": "Brendan Paul"
+    },
+    {
+      "source": "CyberScoop",
+      "category": "cyber_news_breach_reporting",
+      "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
+      "link": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
+      "published": "2026-12-04T17:40:19+00:00",
+      "summary": "<p>Some former government experts suggested the moves are more about preparing for future uncertainty than responding to a current or significant break in encryption.</p>\n<p>The post <a href=\"https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/\">NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption </a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+      "author": "djohnson"
+    },
+    {
+      "source": "The Record",
+      "category": "cyber_news_breach_reporting",
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "link": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "published": "2026-12-04T17:30:00+00:00",
+      "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
+      "author": ""
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "category": "government_authoritative",
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "link": "https://isc.sans.edu/diary/rss/33576",
+      "published": "2026-12-04T17:26:31+00:00",
+      "summary": "<p>About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to",
+      "author": ""
+    },
+    {
+      "source": "Google Cloud Security",
+      "category": "cloud_identity_infrastructure",
+      "title": "A guide to improve your brand safety",
+      "link": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+      "published": "2026-12-04T17:00:00+00:00",
+      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers.</span></p>\n<p><span style=\"vertical-align: baseline;\">Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential issues. Ultimately, it comes down to: </span",
+      "author": "Defne Yazicioglu"
+    },
+    {
+      "source": "Google Cloud Security",
+      "category": "cloud_identity_infrastructure",
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "link": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "published": "2026-12-04T17:00:00+00:00",
+      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit idle when loading datasets for distributed training. Furthermore, their processing pipelines face severe external network bottlenecks durin",
+      "author": "Barak Epstein"
+    },
+    {
+      "source": "Google Cloud Security",
+      "category": "cloud_identity_infrastructure",
+      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+      "link": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+      "published": "2026-12-04T17:00:00+00:00",
+      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a national digital transformation agenda. And it’s the catalyst behind the recent growth of Bahrain's fi",
+      "author": "Chris Esch"
+    },
+    {
+      "source": "Google Cloud Security",
+      "category": "cloud_identity_infrastructure",
+      "title": "What’s new with Google Cloud",
+      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "published": "2026-12-04T17:00:00+00:00",
+      "summary": "<div class=\"block-paragraph\"><p>Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. </p><hr /><p><b>Tip</b>: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: <a href=\"https://cloud.google.com/blog/topics/inside-google-cloud/complete-list-google-cloud-blog-links-2021\">Google Cloud blog 101: Full list of topics, links, and r",
+      "author": "Google Cloud Content & Editorial"
+    },
+    {
+      "source": "Google Cloud Security",
+      "category": "cloud_identity_infrastructure",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "published": "2026-12-04T17:00:00+00:00",
+      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">With </span><a href=\"https://cloud.google.com/ai\"><span style=\"text-decoration: underline; vertical-align: baseline;\">Gemini</span></a><span style=\"vertical-align: baseline;\">, you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post",
+      "author": "Ben Lackey"
+    },
+    {
+      "source": "The Record",
+      "category": "cyber_news_breach_reporting",
+      "title": "DoorDash says AI tools used to steal user data",
+      "link": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "published": "2026-12-04T16:47:00+00:00",
+      "summary": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+      "author": ""
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "published": "2026-12-04T16:25:19+00:00",
+      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+      "author": "Alexander Culafi"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "published": "2026-12-04T16:16:11+00:00",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.\n\nEAGERBEE (",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "Rapid7",
+      "category": "offensive_vulnerability_research",
+      "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
+      "link": "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release",
+      "published": "2026-12-04T15:31:28+00:00",
+      "summary": "",
+      "author": "Alan David Foster"
+    },
+    {
+      "source": "Elastic Security Labs",
+      "category": "detection_response_operations",
+      "title": "Four AWS containment workflows that run on one analyst approval",
+      "link": "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval",
+      "published": "2026-12-04T15:30:00+00:00",
+      "summary": "AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.",
+      "author": "Bryan Porras Blanch,Tal Borenstein"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "cyber_news_breach_reporting",
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "published": "2026-12-04T15:13:53+00:00",
+      "summary": "<p>Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/\">In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "author": "SecurityWeek News"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "published": "2026-12-04T15:00:10+00:00",
+      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "author": "Sponsored by Gen Digital"
+    },
+    {
+      "source": "The Record",
+      "category": "cyber_news_breach_reporting",
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "link": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "published": "2026-12-04T15:00:00+00:00",
+      "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+      "author": ""
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "category": "cyber_news_breach_reporting",
+      "title": "DoorDash Hit by AI Attack, Customer Data Breached",
+      "link": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+      "published": "2026-12-04T15:00:00+00:00",
+      "summary": "Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access",
+      "author": ""
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "published": "2026-12-04T15:00:00+00:00",
+      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+      "author": "Justin Henkel"
+    },
+    {
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed",
+      "link": "https://www.justsecurity.org/166829/russia-war-on-ukraine-already-failed/?utm_source=rss&utm_medium=rss&utm_campaign=russia-war-on-ukraine-already-failed",
+      "published": "2026-12-04T14:48:06+00:00",
+      "summary": "<p>Almost five years into its war against Ukraine, Russia's demands are not only unlikely to be achieved, but are structurally unachievable.</p>\n<p>The post <a href=\"https://www.justsecurity.org/166829/russia-war-on-ukraine-already-failed/\">Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed</a> appeared first on <a href=\"https://www.justsecurity.org\">Just Security</a>.</p>",
+      "author": "Michael Hikari Cecire"
+    },
+    {
+      "source": "CyberScoop",
+      "category": "cyber_news_breach_reporting",
+      "title": "F5 to buy AI agent security firm Zenity for about $700 million",
+      "link": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
+      "published": "2026-12-04T14:22:21+00:00",
+      "summary": "<p>F5 said Thursday it will acquire Zenity, a New York-based company specializing in AI agent security, for approximately $700 million, pairing two approaches to securing software that acts on its own. AI agents plan with a model, then call APIs, tools and other agents, often with an employee&#8217;s authority, and act non-deterministically. &#8220;A perfectly valid [&#8230;]</p>\n<p>The post <a href=\"https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/\">F5 to buy AI agent security firm",
+      "author": "Greg Otto"
+    },
+    {
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment",
+      "link": "https://www.justsecurity.org/166855/genocide-preventing-births-icj-myanmar/?utm_source=rss&utm_medium=rss&utm_campaign=genocide-preventing-births-icj-myanmar",
+      "published": "2026-12-04T14:16:24+00:00",
+      "summary": "<p>The International Court of Justice's Gambia v. Myanmar judgment marked the first by an international court to find genocide by “imposing measures intended to prevent births.”</p>\n<p>The post <a href=\"https://www.justsecurity.org/166855/genocide-preventing-births-icj-myanmar/\">Genocide by Preventing Births: A Legal First in the ICJ&#8217;s Myanmar Judgment</a> appeared first on <a href=\"https://www.justsecurity.org\">Just Security</a>.</p>",
+      "author": "Rosemary Grey"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "published": "2026-12-04T14:15:23+00:00",
+      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "author": "Bill Toulas"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "published": "2026-12-04T14:14:58+00:00",
+      "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+      "author": "Robert Lemos"
+    },
+    {
+      "source": "The Record",
+      "category": "cyber_news_breach_reporting",
+      "title": "Polish public health institute restricts IT access after cyber incident",
+      "link": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+      "published": "2026-12-04T14:13:00+00:00",
+      "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+      "author": ""
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "category": "cyber_news_breach_reporting",
+      "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+      "link": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/",
+      "published": "2026-12-04T14:10:00+00:00",
+      "summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed ‘ReLeak’",
+      "author": ""
+    },
+    {
+      "source": "Check Point Research",
+      "category": "threat_research_primary",
+      "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+      "link": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
+      "published": "2026-12-04T14:00:48+00:00",
+      "summary": "<p>Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13. Like many gamers, Roblox players look for ways to gain an advantage [&#8230;]</p>\n<p>The post <a href=\"https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/\">Hidden",
+      "author": "stcpresearch"
+    },
+    {
+      "source": "Huntress",
+      "category": "detection_response_operations",
+      "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+      "link": "https://www.huntress.com/blog/clickfix-incident-response",
+      "published": "2026-12-04T14:00:00+00:00",
+      "summary": "ClickFix incident response starts with one click. See Huntress data on repeat clicks, a real fake-Docker lure, and what users should do next.",
+      "author": ""
+    },
+    {
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "He Was Leaving the U.S. CBP Demanded His DNA Anyway.",
+      "link": "https://www.justsecurity.org/161502/cbp-demands-dna-sample-immigration-enforcement/?utm_source=rss&utm_medium=rss&utm_campaign=cbp-demands-dna-sample-immigration-enforcement",
+      "published": "2026-12-04T13:49:04+00:00",
+      "summary": "<p>Even after CBP agents verified his fingerprints, passport and national ID, Ronald Genao-Díaz was prosecuted for not giving up a DNA sample.</p>\n<p>The post <a href=\"https://www.justsecurity.org/161502/cbp-demands-dna-sample-immigration-enforcement/\">He Was Leaving the U.S. CBP Demanded His DNA Anyway.</a> appeared first on <a href=\"https://www.justsecurity.org\">Just Security</a>.</p>",
+      "author": "Taman Mohamed"
+    },
+    {
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "Early Edition: December 4, 2026",
+      "link": "https://www.justsecurity.org/166927/early-edition-december-4-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-4-2026",
+      "published": "2026-12-04T13:30:58+00:00",
+      "summary": "<p>Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR &#8211; YEMEN Yemen’s Iran-aligned Houthis yesterday struck a military base in Saudi Arabia that killed Syria’s navy commander and three other Syrian military officers, officials told [&#8230;]</p>\n<p>The post <a href=\"https://www.justsecurity.org/166927/early-edition-december-4-2026/\">Early Edition: December 4, 2026</a> appeared",
+      "author": "Ammanuel Desta"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
+      "published": "2026-12-04T13:22:43+00:00",
+      "summary": "<p>Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA). The DSA is the EU law that obliges large online platforms to assess and reduce the risks their services create for users. If the Commission&#8217;s views are &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12",
+      "author": "Sinisa Markovic"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "cyber_news_breach_reporting",
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "published": "2026-12-04T13:18:36+00:00",
+      "summary": "<p>Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility.</p>\n<p>The post <a href=\"https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/\">Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "author": "Eduard Kovacs"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "published": "2026-12-04T13:05:24+00:00",
+      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "author": "Bill Toulas"
+    },
+    {
+      "source": "Wiz Research",
+      "category": "cloud_identity_infrastructure",
+      "title": "Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",
+      "link": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available",
+      "published": "2026-12-04T13:00:01+00:00",
+      "summary": "Give security teams a fast, governed way to break attack paths, using least-privilege and revertible actions deployed inside their own cloud and orchestrated with Green Agent and Wiz Workflows.",
+      "author": "Bandhna Bedi"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+      "published": "2026-12-04T12:41:06+00:00",
+      "summary": "<p>A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the &#8220;MH-&#8221; prefix followed by 16 uppercase hexadecimal characters. Source: Huntress Device code phishing abuses a Microsoft sign-in method meant for devices that can&#8217;t easily handle a password prompt, such as smart",
+      "author": "Sinisa Markovic"
+    },
+    {
+      "source": "Schneier on Security",
+      "category": "practitioner_analysis",
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "published": "2026-12-04T12:02:30+00:00",
+      "summary": "<p>SØPHIA is an Android app that <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">detects</a> undercover police cars by their electromagnetic broadcasting:</p>\n<blockquote><p>More details from the dev:</p>\n<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable",
+      "author": "Bruce Schneier"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "published": "2026-12-04T12:02:04+00:00",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.\n\nOperation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
+      "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
+      "published": "2026-12-04T12:00:54+00:00",
+      "summary": "<p>This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar.</p>\n<p>The post <a href=\"https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/\">Collection: &lt;i&gt;The Gambia v. Myanmar&lt;/i&gt; at the International Court of Justice</a> appeared first on <a href=\"https://www.justsecurity.org\">Just Security</a>.</p>",
+      "author": "Just Security"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "cyber_news_breach_reporting",
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "published": "2026-12-04T11:50:11+00:00",
+      "summary": "<p>The attackers accessed names, email addresses, phone numbers, and delivery locations.</p>\n<p>The post <a href=\"https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/\">DoorDash User Information Compromised in AI-Assisted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "author": "Ionut Arghire"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Chrome’s March 2027 certificate change puts some website operators on a deadline",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+      "published": "2026-12-04T11:43:14+00:00",
+      "summary": "<p>Google says Chrome intends to stop trusting certificate authority (CA) keys that use ECDSA P-256, also known as secp256r1, starting March 15, 2027. Under the plan, visitors to sites whose TLS certificates chain to an affected CA will see a full-page security warning. Website operators will need to install replacement certificates before the deadline to keep their sites trusted by default in Chrome. What website operators need to check Google said it has contacted all &#8230; <a href=\"https://",
+      "author": "Anamarija Pogorelec"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "published": "2026-12-04T11:36:14+00:00",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.\n\nIts",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "cyber_news_breach_reporting",
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "published": "2026-12-04T11:34:01+00:00",
+      "summary": "<p>The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.</p>\n<p>The post <a href=\"https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/\">Acquia Data Breach Puts Customer Credentials at Risk</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "author": "Ionut Arghire"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "published": "2026-12-04T11:01:47+00:00",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.\n\nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "category": "cyber_news_breach_reporting",
+      "title": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
+      "link": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/",
+      "published": "2026-12-04T11:00:00+00:00",
+      "summary": "Woolworths Group disclosed a cyber incident on December 4, warning customers that personal details and rewards points balances may have been breached",
+      "author": ""
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+      "published": "2026-12-04T10:56:23+00:00",
+      "summary": "<p>Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis&#8217; backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. &#8220;Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel &#038; WHM deployments,&#8221; Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated a",
+      "author": "Sinisa Markovic"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "cyber_news_breach_reporting",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "published": "2026-12-04T10:51:24+00:00",
+      "summary": "<p>Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.</p>\n<p>The post <a href=\"https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/\">JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "author": "Ionut Arghire"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "published": "2026-12-04T10:50:25+00:00",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "author": "Sergiu Gatlan"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "cyber_news_breach_reporting",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "published": "2026-12-04T10:42:06+00:00",
+      "summary": "<p>Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.</p>\n<p>The post <a href=\"https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/\">UK Advances Targeted Ransomware Payment Ban</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "author": "Eduard Kovacs"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
+      "published": "2026-12-04T10:24:12+00:00",
+      "summary": "<p>Method has announced a $140 million Series B financing led by Thrive Capital and Elad Gil, with participation from existing investors Andreessen Horowitz and General Catalyst, and Pax Ventures, as well as new investors 137 Ventures, Glynn Capital, Positive Sum, and Cognition Ventures. The funding will expand Method’s engineering and deployment teams, bringing its platform to more organizations responsible for America’s economic and national security. AI agents are fundamentally changing the b",
+      "author": "Industry News"
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "category": "cyber_news_breach_reporting",
+      "title": "ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program",
+      "link": "https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/",
+      "published": "2026-12-04T10:10:00+00:00",
+      "summary": "ENISA will now be co-responsible for the governance, coordination and operational oversight of the CVE program",
+      "author": ""
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "published": "2026-12-04T09:56:39+00:00",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "published": "2026-12-04T09:44:22+00:00",
+      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+      "author": "Sergiu Gatlan"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "DoorDash breached by attackers using AI, user data accessed",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+      "published": "2026-12-04T09:35:54+00:00",
+      "summary": "<p>Attackers using automated AI tools broke into DoorDash systems and accessed users&#8217; information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries. &#8220;In November, we discovered that unauthorized actors used AI too",
+      "author": "Sinisa Markovic"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
+      "published": "2026-12-04T09:17:04+00:00",
+      "summary": "<p>Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler. Logic bugs occur when software violates a rule it is expected to follow. These rules, known as invariants, are often implicit in the code and &#8230; <a href=\"https://www.helpnetsecurity.com",
+      "author": "Anamarija Pogorelec"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "cyber_news_breach_reporting",
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "published": "2026-12-04T08:54:17+00:00",
+      "summary": "<p>This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.</p>\n<p>The post <a href=\"https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/\">F5 Bets $700 Million on AI Agent Security With Zenity Deal</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "author": "Eduard Kovacs"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "published": "2026-12-04T08:38:40+00:00",
+      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "author": "Sergiu Gatlan"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "cyber_news_breach_reporting",
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "published": "2026-12-04T08:02:45+00:00",
+      "summary": "<p>A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.</p>\n<p>The post <a href=\"https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/\">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "author": "Ionut Arghire"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "published": "2026-12-04T07:37:14+00:00",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "author": "Sergiu Gatlan"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
+      "published": "2026-12-04T07:37:09+00:00",
+      "summary": "<p>I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, but only CVE-2026-124194 was already being exploited. There were 63 CVEs rated Critical. Microsoft is not alone in &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tue",
+      "author": "Help Net Security"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "published": "2026-12-04T07:26:58+00:00",
+      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.\n\nZimbra released version 10.1.22 the same day, but the",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "published": "2026-12-04T07:08:57+00:00",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.\n\nAs part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+      "published": "2026-12-04T06:30:51+00:00",
+      "summary": "<p>In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records can harm patients. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow. He warns that controls &#8230; <a h",
+      "author": "Mirko Zorz"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+      "published": "2026-12-04T06:00:15+00:00",
+      "summary": "<p>AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets. The Apple mobile app requires iOS or iPadOS 17 or &#8230; <a href=\"https://www.helpnetsecu",
+      "author": "Anamarija Pogorelec"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "published": "2026-12-04T04:19:14+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "category": "government_authoritative",
+      "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+      "link": "https://isc.sans.edu/diary/rss/33574",
+      "published": "2026-12-04T02:30:12+00:00",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "author": ""
+    },
+    {
+      "source": "Risky Business News",
+      "category": "practitioner_analysis",
+      "title": "Risky Bulletin: NSA urges immediate PQC transition",
+      "link": "https://risky.biz/RBNEWS642/",
+      "published": "2026-12-04T01:14:49+00:00",
+      "summary": "The NSA urges an immediate transition to post quantum algorithms, hackers breach a New Zealand Ministry of Foreign Affairs system, the UK will ban critical infrastructure ransomware payments, and Drupal’s parent company gets hacked.",
+      "author": ""
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "published": "2026-12-04T01:08:48+00:00",
+      "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+      "author": "Lawrence Abrams"
+    },
+    {
+      "source": "Sysdig",
+      "category": "detection_response_operations",
+      "title": "Security briefing: November 2026",
+      "link": "https://webflow.sysdig.com/blog/security-briefing-november-2026",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "",
+      "author": ""
+    },
+    {
+      "source": "Simon Willison",
+      "category": "ai_security_agentic_risk",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "published": "2026-12-03T23:59:21+00:00",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=i3dfR7xm3iI\">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (<a href=\"https://docs.datasette.io/en/latest/changelog.html#label-templates-and-setting-a-table-s-label-column\">added in",
+      "author": ""
+    },
+    {
+      "source": "Google Cloud Security",
+      "category": "cloud_identity_infrastructure",
+      "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+      "link": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+      "published": "2026-12-03T23:55:00+00:00",
+      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">On December 2, the National Security Agency (NSA) issued </span><a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF\" rel=\"noopener\" target=\"_blank\"><span style=\"text-decoration: underline; vertical-align: baseline;\">new cybersecurity guidance</span></a><span style=\"vertical-align: baseline;\"> urging organizations to speed up their transition to post-quantum cry",
+      "author": "Chris Betz"
+    },
+    {
+      "source": "Unit 42",
+      "category": "threat_research_primary",
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "link": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+      "published": "2026-12-03T23:00:13+00:00",
+      "summary": "<p>Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/\">The Risk of Consumer-to-Corporate Re-Sent Emails</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
+      "author": "Roni Yehanov"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "category": "government_authoritative",
+      "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+      "link": "https://isc.sans.edu/diary/rss/33568",
+      "published": "2026-12-03T22:54:45+00:00",
+      "summary": "<p>The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.</p>&#xd;",
+      "author": ""
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+      "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+      "published": "2026-12-03T22:51:31+00:00",
+      "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
+      "author": "Robert Lemos"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+      "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+      "published": "2026-12-03T22:27:31+00:00",
+      "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
+      "author": "Jai Vijayan"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+      "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+      "published": "2026-12-03T21:47:22+00:00",
+      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+      "author": "Agam Shah"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+      "published": "2026-12-03T21:23:04+00:00",
+      "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+      "author": "Nate Nelson"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "What We Missed: 1Password Breached Via GitHub Account",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+      "published": "2026-12-03T20:50:06+00:00",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+      "author": "Rob Wright"
+    },
+    {
+      "source": "Wiz Research",
+      "category": "cloud_identity_infrastructure",
+      "title": "Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration",
+      "link": "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility",
+      "published": "2026-12-03T20:09:17+00:00",
+      "summary": "Accelerate post-quantum cryptography migration with Wiz for PQC Readiness: continuous CBOM inventory, Security Graph risk prioritization, and guardrails.",
+      "author": "Bryan Rosensteel"
+    },
     {
       "source": "Orca Security Research",
       "category": "cloud_identity_infrastructure",
@@ -540,13 +1305,31 @@
       "author": "Jake Kramber"
     },
     {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "published": "2026-12-03T19:21:39+00:00",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "author": "Lawrence Abrams"
+      "source": "Simon Willison",
+      "category": "ai_security_agentic_risk",
+      "title": "datasette-graphql 3.1a0",
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "published": "2026-12-03T19:04:57+00:00",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p>\n        <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p>\n<ul>\n<li>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. <a href=\"https://github.com/simonw/datasette-graphql/issues/97\">#97</a></li>\n<l",
+      "author": ""
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "threat_research_primary",
+      "title": "The Good Chocolate",
+      "link": "https://blog.talosintelligence.com/the-good-chocolate/",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
+      "author": "Hazel Burton"
+    },
+    {
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "Litigation Tracker: Legal Challenges to Trump Administration Actions",
+      "link": "https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/?utm_source=rss&utm_medium=rss&utm_campaign=tracker-litigation-legal-challenges-trump-administration",
+      "published": "2026-12-03T18:50:19+00:00",
+      "summary": "<p>A public resource tracking all the legal challenges to the Trump administration's executive orders and actions.</p>\n<p>The post <a href=\"https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/\">Litigation Tracker: Legal Challenges to Trump Administration Actions</a> appeared first on <a href=\"https://www.justsecurity.org\">Just Security</a>.</p>",
+      "author": "Just Security"
     },
     {
       "source": "CyberScoop",
@@ -558,6 +1341,15 @@
       "author": "Tim Starks"
     },
     {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "published": "2026-12-03T18:23:43+00:00",
+      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
       "source": "Chainalysis",
       "category": "ransomware_ecrime_financial_crime",
       "title": "The Chainalysis 2026 Geography of Crypto Report (Part 1 of 2): Podcast Ep. 177",
@@ -567,39 +1359,21 @@
       "author": "Chainalysis Team"
     },
     {
-      "source": "The Record",
-      "category": "cyber_news_breach_reporting",
-      "title": "Port of Rotterdam investigating theft of employee data",
-      "link": "https://therecord.media/rotterdam-port-cyberattack-data",
-      "published": "2026-12-03T17:45:00+00:00",
-      "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+      "source": "Huntress",
+      "category": "detection_response_operations",
+      "title": "Operation Broken Ledger: Scrambaiters Take on Cybercrime",
+      "link": "https://www.huntress.com/blog/operation-broken-ledger",
+      "published": "2026-12-03T18:00:00+00:00",
+      "summary": "Operation Broke Ledger put 60+ scrambaiters, hackers, and law enforcement in Tampa for a week. See what Huntress learned fighting cybercrime as a network.",
       "author": ""
     },
     {
       "source": "The Hacker News",
       "category": "cyber_news_breach_reporting",
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "published": "2026-12-03T17:43:10+00:00",
-      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network access to the controller's online services, the interface used to program and manage it.\n\nThirteen of the 26 affected products have a fixed version",
-      "author": "info@thehackernews.com (The Hacker News)"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "published": "2026-12-03T17:24:41+00:00",
-      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.\n\nThe campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
-      "author": "info@thehackernews.com (The Hacker News)"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "published": "2026-12-03T17:04:49+00:00",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "published": "2026-12-03T17:45:35+00:00",
+      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
       "author": "info@thehackernews.com (The Hacker News)"
     },
     {
@@ -610,24 +1384,6 @@
       "published": "2026-12-03T17:00:00+00:00",
       "summary": "<p>This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/\">What&#8217;s new in Microsoft Security: December 2026</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>",
       "author": "Lindsay Myers"
-    },
-    {
-      "source": "Google Cloud Security",
-      "category": "cloud_identity_infrastructure",
-      "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
-      "link": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
-      "published": "2026-12-03T17:00:00+00:00",
-      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Do you have a workload that needs a lot of nodes, </span><span style=\"font-style: italic; vertical-align: baseline;\">stat</span><span style=\"vertical-align: baseline;\">? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes.    </span></p>\n<p><span style=\"vertical-align: baseline;\">Historically, achievin",
-      "author": "Piotr Betkier"
-    },
-    {
-      "source": "Google Cloud Security",
-      "category": "cloud_identity_infrastructure",
-      "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
-      "link": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
-      "published": "2026-12-03T17:00:00+00:00",
-      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The </span><a href=\"https://docs.cloud.google.com/alloydb/docs/ai/create-scann-index\"><span style=\"text-decoration: underline; vertical-align: baseline;\">ScaNN index in AlloyDB</span></a><span style=\"vertical-align: baseline;\"> brings Google Research’s state-of-the-art vector indexing directly into",
-      "author": "Bin Song"
     },
     {
       "source": "Google Cloud Security",
@@ -648,6 +1404,24 @@
       "author": "Everton Rodrigues"
     },
     {
+      "source": "Google Cloud Security",
+      "category": "cloud_identity_infrastructure",
+      "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+      "link": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
+      "published": "2026-12-03T17:00:00+00:00",
+      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Do you have a workload that needs a lot of nodes, </span><span style=\"font-style: italic; vertical-align: baseline;\">stat</span><span style=\"vertical-align: baseline;\">? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes.    </span></p>\n<p><span style=\"vertical-align: baseline;\">Historically, achievin",
+      "author": "Piotr Betkier"
+    },
+    {
+      "source": "Google Cloud Security",
+      "category": "cloud_identity_infrastructure",
+      "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
+      "link": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
+      "published": "2026-12-03T17:00:00+00:00",
+      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The </span><a href=\"https://docs.cloud.google.com/alloydb/docs/ai/create-scann-index\"><span style=\"text-decoration: underline; vertical-align: baseline;\">ScaNN index in AlloyDB</span></a><span style=\"vertical-align: baseline;\"> brings Google Research’s state-of-the-art vector indexing directly into",
+      "author": "Bin Song"
+    },
+    {
       "source": "Infosecurity Magazine",
       "category": "cyber_news_breach_reporting",
       "title": "Lunex Stealer Targets European Hospitality With New Script Chain",
@@ -664,24 +1438,6 @@
       "published": "2026-12-03T16:51:28+00:00",
       "summary": "<p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p>\n<p>The post <a href=\"https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/\">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
       "author": "Eduard Kovacs"
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "category": "government_authoritative",
-      "title": "&#x3f;Yes&#x21;&#x3f;: A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "link": "https://isc.sans.edu/diary/rss/33568",
-      "published": "2026-12-03T16:26:17+00:00",
-      "summary": "<p>The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.</p>&#xd;",
-      "author": ""
-    },
-    {
-      "source": "The Record",
-      "category": "cyber_news_breach_reporting",
-      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-      "link": "https://therecord.media/france-cyberattack-bred-breach",
-      "published": "2026-12-03T16:15:00+00:00",
-      "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
-      "author": ""
     },
     {
       "source": "SecurityWeek",
@@ -729,49 +1485,22 @@
       "author": "Emma Burdett"
     },
     {
-      "source": "The Record",
-      "category": "cyber_news_breach_reporting",
-      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-      "link": "https://therecord.media/uk-cryptography-cyber-encryption",
-      "published": "2026-12-03T15:15:00+00:00",
-      "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
-      "author": ""
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "The Obligation to Prevent Genocide: Logic and the Law at the ICJ",
+      "link": "https://www.justsecurity.org/166607/obligation-prevent-genocide-icj/?utm_source=rss&utm_medium=rss&utm_campaign=obligation-prevent-genocide-icj",
+      "published": "2026-12-03T14:14:43+00:00",
+      "summary": "<p>The Court's judgment recognizes that the obligation to prevent genocide may be breached when there is a serious risk of one being committed.</p>\n<p>The post <a href=\"https://www.justsecurity.org/166607/obligation-prevent-genocide-icj/\">The Obligation to Prevent Genocide: Logic and the Law at the ICJ</a> appeared first on <a href=\"https://www.justsecurity.org\">Just Security</a>.</p>",
+      "author": "Niko Pavlopoulos"
     },
     {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "published": "2026-12-03T15:01:11+00:00",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "author": "Sponsored by Huntress Labs"
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
-      "published": "2026-12-03T14:44:24+00:00",
-      "summary": "<p>JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with build results and artifacts, the company warned on Wednesday. About TeamCity TeamCity is JetBrains&#8217; continuous integration and continuous delivery (CI/CD) server, i.e., the software that auto",
-      "author": "Zeljka Zorz"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "published": "2026-12-03T14:14:17+00:00",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "author": "Bill Toulas"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "published": "2026-12-03T14:13:09+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n\"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "author": "info@thehackernews.com (The Hacker News)"
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "AI Needs an Accountability Architecture",
+      "link": "https://www.justsecurity.org/160333/ai-needs-accountability-architecture/?utm_source=rss&utm_medium=rss&utm_campaign=ai-needs-accountability-architecture",
+      "published": "2026-12-03T14:05:29+00:00",
+      "summary": "<p>AI is outpacing the institutions meant to govern it. Seven steps to build an accountability architecture for frontier AI, from national authorities to audits.</p>\n<p>The post <a href=\"https://www.justsecurity.org/160333/ai-needs-accountability-architecture/\">AI Needs an Accountability Architecture</a> appeared first on <a href=\"https://www.justsecurity.org\">Just Security</a>.</p>",
+      "author": "Samir Karoum"
     },
     {
       "source": "Huntress",
@@ -801,58 +1530,22 @@
       "author": ""
     },
     {
-      "source": "SecurityWeek",
-      "category": "cyber_news_breach_reporting",
-      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-      "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-      "published": "2026-12-03T13:51:00+00:00",
-      "summary": "<p>The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption.</p>\n<p>The post <a href=\"https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/\">Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "author": "Eduard Kovacs"
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "Lessons from a Century of Congressional Investigations for Holding the Trump Administration to Account",
+      "link": "https://www.justsecurity.org/165992/lessons-congressional-investigations-trump-administration-accountable/?utm_source=rss&utm_medium=rss&utm_campaign=lessons-congressional-investigations-trump-administration-accountable",
+      "published": "2026-12-03T13:49:39+00:00",
+      "summary": "<p>As a new Congress prepares to convene early next year, members should look to history for how they can maximize the chances of durable reform.</p>\n<p>The post <a href=\"https://www.justsecurity.org/165992/lessons-congressional-investigations-trump-administration-accountable/\">Lessons from a Century of Congressional Investigations for Holding the Trump Administration to Account</a> appeared first on <a href=\"https://www.justsecurity.org\">Just Security</a>.</p>",
+      "author": "Ananya Agustin Malhotra"
     },
     {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "published": "2026-12-03T13:30:00+00:00",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "author": "Bill Toulas"
-    },
-    {
-      "source": "The Record",
-      "category": "cyber_news_breach_reporting",
-      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-      "link": "https://therecord.media/ransomware-united-kingdom-ban",
-      "published": "2026-12-03T13:30:00+00:00",
-      "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
-      "author": ""
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
-      "published": "2026-12-03T13:15:06+00:00",
-      "summary": "<p>UK hospitals, councils, schools, power stations, transport hubs and other public sector organizations and critical national infrastructure (CNI) providers will be barred from paying ransomware demands, the UK government announced today. The professed goal of this measure is to &#8220;undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals,&#8221; and to make the UK the &#8220;hardest place in the world to conduct ran",
-      "author": "Zeljka Zorz"
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "pCloud Pass breach reached deeper than first disclosed",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
-      "published": "2026-12-03T12:42:58+00:00",
-      "summary": "<p>Encrypted copies of users&#8217; vault data were exposed in last week&#8217;s cyberattack on pCloud Pass, the Swiss-based cloud storage service has confirmed. pCloud disclosed the new details in an email to customers, which follows the company&#8217;s initial disclosure on November 27. At that time the company claimed a small number of pCloud Pass user email addresses were exposed and that login attempts were made. &#8220;Your data has not been compromised,&#8221; pCloud said on Reddit, witho",
-      "author": "Sinisa Markovic"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "published": "2026-12-03T12:34:55+00:00",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale.\n\nEven organizations using phishing-resistant MFA can",
-      "author": "info@thehackernews.com (The Hacker News)"
+      "source": "Just Security",
+      "category": "policy_strategy_geopolitics",
+      "title": "Early Edition: December 3, 2026",
+      "link": "https://www.justsecurity.org/166729/early-edition-december-3-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-3-2026",
+      "published": "2026-12-03T13:22:24+00:00",
+      "summary": "<p>Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR Iran’s Islamic Revolutionary Guard Corps’ Navy today said an oil tanker exploded and caught fire after hitting a sea mine while attempting to leave the Strait [&#8230;]</p>\n<p>The post <a href=\"https://www.justsecurity.org/166729/early-edition-december-3-2026/\">Early Edition: December 3, 2026</a> appeared first on <a href=\"https:",
+      "author": "Ammanuel Desta"
     },
     {
       "source": "Schneier on Security",
@@ -862,24 +1555,6 @@
       "published": "2026-12-03T12:25:37+00:00",
       "summary": "<p>The NSA just published a <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p>\n<blockquote><p>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of s",
       "author": "Bruce Schneier"
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "cyber_news_breach_reporting",
-      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-      "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-      "published": "2026-12-03T12:23:15+00:00",
-      "summary": "<p>Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO.</p>\n<p>The post <a href=\"https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/\">CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "author": "Kevin Townsend"
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "cyber_news_breach_reporting",
-      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-      "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-      "published": "2026-12-03T12:13:50+00:00",
-      "summary": "<p>Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available.</p>\n<p>The post <a href=\"https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/\">Django Patches &#8216;Django4Shell&#8217; Flaw Leading to RCE</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "author": "Ionut Arghire"
     },
     {
       "source": "Cloudflare Security",
@@ -900,24 +1575,6 @@
       "author": "Bruce Schneier"
     },
     {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "published": "2026-12-03T12:03:32+00:00",
-      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
-      "author": "info@thehackernews.com (The Hacker News)"
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "cyber_news_breach_reporting",
-      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-      "published": "2026-12-03T12:01:49+00:00",
-      "summary": "<p>Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.</p>\n<p>The post <a href=\"https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/\">Accenture Responds to INC Ransomware Group’s Data Theft Claims</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "author": "Eduard Kovacs"
-    },
-    {
       "source": "NCSC UK",
       "category": "government_authoritative",
       "title": "Cryptographic agility: part of your PQC migration",
@@ -925,15 +1582,6 @@
       "published": "2026-12-03T12:00:00+00:00",
       "summary": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
       "author": ""
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "published": "2026-12-03T11:33:14+00:00",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "author": "Sergiu Gatlan"
     },
     {
       "source": "Infosecurity Magazine",
@@ -954,15 +1602,6 @@
       "author": ""
     },
     {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "GitHub scans the code your pull request never touched",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/",
-      "published": "2026-12-03T11:03:16+00:00",
-      "summary": "<p>GitHub outlined how developers can check code for vulnerabilities as they write it, review pull requests before merging, and scan existing code. The company said it detected more than 200 million vulnerabilities from January through October 2026, citing internal data. In an ArmorCode survey of 200 senior security and technology leaders, 40% chose the volume of AI-generated code awaiting human review as their top software security challenge. A separate Flux survey found that nearly half &#8230",
-      "author": "Anamarija Pogorelec"
-    },
-    {
       "source": "Cisco Talos",
       "category": "threat_research_primary",
       "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
@@ -972,15 +1611,6 @@
       "author": "Joey Chen"
     },
     {
-      "source": "SecurityWeek",
-      "category": "cyber_news_breach_reporting",
-      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-      "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-      "published": "2026-12-03T10:54:19+00:00",
-      "summary": "<p>Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information.</p>\n<p>The post <a href=\"https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/\">HPE Patches Critical Flaws in Central On-Premises Platform</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "author": "Ionut Arghire"
-    },
-    {
       "source": "Infosecurity Magazine",
       "category": "cyber_news_breach_reporting",
       "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
@@ -988,33 +1618,6 @@
       "published": "2026-12-03T10:45:00+00:00",
       "summary": "An attacker targeted Perplexity’s infrastructure using Cairn, an AI-driven offensive tool",
       "author": ""
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "AI agent that failed to breach Perplexity compromised two other companies",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
-      "published": "2026-12-03T10:42:54+00:00",
-      "summary": "<p>An autonomous AI agent spent two weeks trying to pull cloud credentials out of Perplexity&#8217;s infrastructure to reach Amazon Bedrock models, and got much further at two other companies it went after. The attacker wanted access to Amazon Bedrock, the AWS service that offers frontier AI models from several providers through one API, but none of the agent&#8217;s attempts against Perplexity&#8217;s systems got through, the company said in an incident write-up. &#8220;Perplexity Computer, our",
-      "author": "Sinisa Markovic"
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "cyber_news_breach_reporting",
-      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-      "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-      "published": "2026-12-03T10:32:11+00:00",
-      "summary": "<p>Google rolled out enhanced security and privacy features and improved scam protections for more Android users.</p>\n<p>The post <a href=\"https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/\">Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "author": "Ionut Arghire"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "published": "2026-12-03T10:20:08+00:00",
-      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-      "author": "Sergiu Gatlan"
     },
     {
       "source": "Elastic Security Labs",
@@ -1035,51 +1638,6 @@
       "author": ""
     },
     {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/",
-      "published": "2026-12-03T09:52:14+00:00",
-      "summary": "<p>Wireshark 5.0.0, the first release of the 5.0 branch, can tag each captured packet with the process on the capturing host that sent or received it. The Wireshark developers turned the feature on by default in the GUI, which records process IDs and names unless you switch it off. That changes what a capture file gives away. A pcapng you send to a vendor or attach to a ticket can now tell the recipient which &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/\"",
-      "author": "Sinisa Markovic"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "published": "2026-12-03T09:33:45+00:00",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
-      "author": "info@thehackernews.com (The Hacker News)"
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "CrushMFT 27 replaces CrushFTP 12 with a security-first rebuild",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released/",
-      "published": "2026-12-03T09:32:55+00:00",
-      "summary": "<p>The team behind CrushFTP released CrushMFT 27, a rebuilt managed file transfer server that takes the place of a CrushFTP 12 release. CrushFTP 11 gets security fixes until December 1, 2028, which gives users two years to move. Partners keep connecting with the same SFTP clients, and users keep their accounts. Everything behind those connections is new. A migration assistant copies settings from versions 8 through 11 into a fresh install, reports what happens to &#8230; <a href=\"https://www.hel",
-      "author": "Anamarija Pogorelec"
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "cyber_news_breach_reporting",
-      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-      "link": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-      "published": "2026-12-03T09:29:48+00:00",
-      "summary": "<p>The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B.</p>\n<p>The post <a href=\"https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/\">Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "author": "SecurityWeek News"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "published": "2026-12-03T09:08:34+00:00",
-      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "author": "Sergiu Gatlan"
-    },
-    {
       "source": "Infosecurity Magazine",
       "category": "cyber_news_breach_reporting",
       "title": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
@@ -1098,60 +1656,6 @@
       "author": "Nate Nelson"
     },
     {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "published": "2026-12-03T08:56:46+00:00",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials.\n\n\"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
-      "author": "info@thehackernews.com (The Hacker News)"
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Germany puts €464,160 into fixing FreeBSD’s Secure Boot and supply-chain gaps",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/",
-      "published": "2026-12-03T08:55:43+00:00",
-      "summary": "<p>Germany&#8217;s Sovereign Tech Agency will pay €464,160 for nine packages of FreeBSD work. The work targets the gaps that keep the operating system out of large enterprise deployments. The FreeBSD Foundation manages the contract, which covers work from October 2026 through January 2027. If you run FreeBSD on hardware that requires Secure Boot, you do a lot of manual setup, and some platforms can&#8217;t be supported at all. Companies that ship FreeBSD inside appliances, hosting &#8230; <a hre",
-      "author": "Anamarija Pogorelec"
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Akeyless traces exposed credentials to the systems they put at risk",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
-      "published": "2026-12-03T08:35:28+00:00",
-      "summary": "<p>Akeyless has announced the general availability of Akeyless Identity &#038; Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments. Contextual intelligence reveals how these exposures threaten critical systems and data, while AI-powered guidance accelerates remediation. With this latest offering, the Akeyless platform brings together identity risk discovery and remediation, native credential lifecycle management,",
-      "author": "Industry News"
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
-      "link": "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/",
-      "published": "2026-12-03T08:14:17+00:00",
-      "summary": "<p>DevAI has announced Blast Radius, which shows IT teams which business applications and hardware a patch or migration will affect before they run it. Recent major outages have exposed the complexity of seemingly simple upgrades or migrations. Blast Radius traces dependencies from applications through the virtualization layer to the physical infrastructure, reconciling data from CMDB, virtualization, observability, and endpoint security tools through DevAI’s IT Intelligence Engine, giving IT te",
-      "author": "Industry News"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-      "published": "2026-12-03T07:25:58+00:00",
-      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-      "author": "Sergiu Gatlan"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "published": "2026-12-03T07:03:36+00:00",
-      "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\n\nFrontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development \"a significant threat to",
-      "author": "info@thehackernews.com (The Hacker News)"
-    },
-    {
       "source": "Kaspersky Securelist",
       "category": "threat_research_primary",
       "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
@@ -1159,15 +1663,6 @@
       "published": "2026-12-03T07:00:00+00:00",
       "summary": "How the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors are connected to each other and to the HelloNet campaign. We break down the architecture of new plugins, previously undocumented loaders, and attack chains in Russia.",
       "author": "Anton Kargin, Konstantin Isakov"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "published": "2026-12-03T06:44:42+00:00",
-      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.\n\n\"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
-      "author": "info@thehackernews.com (The Hacker News)"
     },
     {
       "source": "Simon Willison",
@@ -1242,6 +1737,15 @@
       "author": "Graham Cluley"
     },
     {
+      "source": "Recorded Future",
+      "category": "threat_research_primary",
+      "title": "Quantum Risk: What Security Leaders Need to Know",
+      "link": "https://www.recordedfuture.com/research/post-quantum-cryptography-migration",
+      "published": "2026-12-03T00:00:00+00:00",
+      "summary": "Discover essential quantum risk insights for security leaders, including PQC migration timelines, key cryptographic threats, and strategic mitigations.",
+      "author": ""
+    },
+    {
       "source": "Sysdig",
       "category": "detection_response_operations",
       "title": "Kubernetes 1.38 - New security features",
@@ -1269,24 +1773,6 @@
       "author": "Rikki George"
     },
     {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "published": "2026-12-02T22:32:39+00:00",
-      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-      "author": "Bill Toulas"
-    },
-    {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-      "published": "2026-12-02T21:57:23+00:00",
-      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-      "author": "Jai Vijayan"
-    },
-    {
       "source": "CyberScoop",
       "category": "cyber_news_breach_reporting",
       "title": "House Dems foreshadow an aggressive tone on AI, regulation",
@@ -1296,24 +1782,6 @@
       "author": "djohnson"
     },
     {
-      "source": "The Record",
-      "category": "cyber_news_breach_reporting",
-      "title": "Flock announces major staff reduction amid ongoing backlash",
-      "link": "https://therecord.media/flock-safety-cameras-layoffs",
-      "published": "2026-12-02T21:30:00+00:00",
-      "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
-      "author": ""
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "published": "2026-12-02T21:06:22+00:00",
-      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-      "author": "Lawrence Abrams"
-    },
-    {
       "source": "Citizen Lab",
       "category": "threat_research_primary",
       "title": "Chinese Police Contacted Members of WeChat Group Discussing Melbourne Vigil",
@@ -1321,15 +1789,6 @@
       "published": "2026-12-02T20:55:32+00:00",
       "summary": "<p>Senior research fellow Jeffrey Knockel spoke with The Guardian about automated flagging mechanisms in WeChat.</p>\n<p>The post <a href=\"https://citizenlab.ca/chinese-police-contacted-members-of-wechat-group-discussing-melbourne-vigil/\">Chinese Police Contacted Members of WeChat Group Discussing Melbourne Vigil</a> appeared first on <a href=\"https://citizenlab.ca\">The Citizen Lab</a>.</p>",
       "author": "Anna Mackay"
-    },
-    {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-      "published": "2026-12-02T20:53:15+00:00",
-      "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-      "author": "Alexander Culafi"
     },
     {
       "source": "CyberScoop",
@@ -1395,51 +1854,6 @@
       "author": "The Orca Research Pod"
     },
     {
-      "source": "Google Cloud Security",
-      "category": "cloud_identity_infrastructure",
-      "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
-      "link": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
-      "published": "2026-12-02T17:00:00+00:00",
-      "summary": "<div class=\"block-paragraph_advanced\"><p style=\"text-align: justify;\"><span style=\"vertical-align: baseline;\">At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. </span><span style=\"vertical-align: baseline;\">But for enterprise architects migrating mission-critical workloads, the cloud provider's network can sometimes feel like a \"black bo",
-      "author": "Naseef Chukkan"
-    },
-    {
-      "source": "Google Cloud Security",
-      "category": "cloud_identity_infrastructure",
-      "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
-      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
-      "published": "2026-12-02T17:00:00+00:00",
-      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (QA) stress tests.Every machine must pass QA before the cluster is handed to the customer. Quickly fixing the small fraction of complex multi-part faults accelerates how fast new ca",
-      "author": "Yuanlin Wen"
-    },
-    {
-      "source": "Google Cloud Security",
-      "category": "cloud_identity_infrastructure",
-      "title": "Announcing Conversational Analytics for Bigtable and Firestore",
-      "link": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
-      "published": "2026-12-02T17:00:00+00:00",
-      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Modern AI workflows demand instant access to operational data. Earlier this year, Google Cloud announced </span><a href=\"https://cloud.google.com/blog/products/data-analytics/conversational-analytics-in-google-data-cloud-in-q326\"><span style=\"text-decoration: underline; vertical-align: baseline;\">Conversational Analytics in Google Data Cloud</span></a><span style=\"vertical-align: baseline;\">, bringing autonomous dat",
-      "author": "Sichen Liu"
-    },
-    {
-      "source": "Google Cloud Security",
-      "category": "cloud_identity_infrastructure",
-      "title": "How Confidential Agents can help you achieve continuous compliance",
-      "link": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/",
-      "published": "2026-12-02T17:00:00+00:00",
-      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Agents can help turn compliance regulation reviews and background checks into operational reality. They can help slash auditing costs and accelerate time-to-market, but they also introduce a security paradox: How do you trust an agent with sensitive data without exposing it to the host infrastructure, the model provider, or a malicious actor?  </span></p>\n<p><span style=\"vertical-align: baseline;\">To defend data aga",
-      "author": "Evgeny Yakimov"
-    },
-    {
-      "source": "Google Cloud Security",
-      "category": "cloud_identity_infrastructure",
-      "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
-      "link": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
-      "published": "2026-12-02T17:00:00+00:00",
-      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source </span><a href=\"https://github.com/GoogleCloudPlatform/generative-ai/tree/main/search/gemini-enterprise/ge-demo-generator\" rel=\"noopener\" target=\"_blank\"><span style=\"text-decoration: underline; vertical-align:",
-      "author": "David Smith"
-    },
-    {
       "source": "Orca Security Research",
       "category": "cloud_identity_infrastructure",
       "title": "Actively Exploited TYPO3 CMS Vulnerability (CVE-2026-125160) Leaks Server Paths and Enables XSS",
@@ -1467,15 +1881,6 @@
       "author": ""
     },
     {
-      "source": "Infosecurity Magazine",
-      "category": "cyber_news_breach_reporting",
-      "title": "DevGating PyPI Malware Hides Until it Reaches Developers",
-      "link": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
-      "published": "2026-12-02T16:00:00+00:00",
-      "summary": "PyPI malware campaign hides its payload until a developer's own dependencies unlock it",
-      "author": ""
-    },
-    {
       "source": "Krebs on Security",
       "category": "practitioner_analysis",
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -1492,33 +1897,6 @@
       "published": "2026-12-02T15:00:42+00:00",
       "summary": "<p>We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/\">Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
       "author": "Asher Davila, Chris Navarrete and Doel Santos"
-    },
-    {
-      "source": "Infosecurity Magazine",
-      "category": "cyber_news_breach_reporting",
-      "title": "Canada Says Export Permit Breach Affected 125,000 Documents",
-      "link": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
-      "published": "2026-12-02T15:00:00+00:00",
-      "summary": "Canada says about 4,600 individuals or organizations were affected by its export system breach",
-      "author": ""
-    },
-    {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-      "published": "2026-12-02T14:46:10+00:00",
-      "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-      "author": "Elizabeth Montalbano"
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "cyber_news_breach_reporting",
-      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-      "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-      "published": "2026-12-02T14:40:38+00:00",
-      "summary": "<p>Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results.</p>\n<p>The post <a href=\"https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/\">Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "author": "SecurityWeek News"
     },
     {
       "source": "Rapid7",
@@ -1566,24 +1944,6 @@
       "author": "Brendan Irvine-Broque"
     },
     {
-      "source": "Google Cloud Security",
-      "category": "cloud_identity_infrastructure",
-      "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
-      "link": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
-      "published": "2026-12-02T14:00:00+00:00",
-      "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">At Google Cloud, we are committed to upholding the highest standards of security, compliance, and</span><a href=\"http://goo.gle/sovereign-cloud\" target=\"_blank\"><span style=\"text-decoration: underline; vertical-align: baseline;\"> digital sovereignty</span></a><span style=\"vertical-align: baseline;\"> to foster trust across regulated customers including defense ministries, public sector institutions, and allied comman",
-      "author": "Jai Haridas"
-    },
-    {
-      "source": "Infosecurity Magazine",
-      "category": "cyber_news_breach_reporting",
-      "title": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes",
-      "link": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/",
-      "published": "2026-12-02T13:15:00+00:00",
-      "summary": "Microsoft assessed that the AOF CyberStrikeAI sped up the operation and allowed attackers to adapt quickly during an attack on an Internet Service Provider",
-      "author": ""
-    },
-    {
       "source": "Wiz Research",
       "category": "cloud_identity_infrastructure",
       "title": "Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph",
@@ -1620,15 +1980,6 @@
       "author": ""
     },
     {
-      "source": "Infosecurity Magazine",
-      "category": "cyber_news_breach_reporting",
-      "title": "Google Adds New Security Features to Android Advanced Protection",
-      "link": "https://www.infosecurity-magazine.com/news/google-updates-android-advanced/",
-      "published": "2026-12-02T12:00:00+00:00",
-      "summary": "Google has also enabled organizations to enforce Advanced Protection across managed Android devices through enterprise security policies",
-      "author": ""
-    },
-    {
       "source": "Rapid7",
       "category": "offensive_vulnerability_research",
       "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
@@ -1645,15 +1996,6 @@
       "published": "2026-12-02T10:02:24+00:00",
       "summary": "A weekly Elastic Workflow now handles our detection rule tuning, scoring every rule for noise, volume and silence. The noisiest rules surface before an analyst ever asks us to look.",
       "author": "Sean Hoffmann"
-    },
-    {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-      "published": "2026-12-02T07:00:00+00:00",
-      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-      "author": "Robert Lemos"
     },
     {
       "source": "Risky Business News",
@@ -1764,15 +2106,6 @@
       "author": "Andy Piazza"
     },
     {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "Canada Spots AI Threats to Government Networks",
-      "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-      "published": "2026-12-01T21:33:10+00:00",
-      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-      "author": "Jai Vijayan"
-    },
-    {
       "source": "CyberScoop",
       "category": "cyber_news_breach_reporting",
       "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
@@ -1780,15 +2113,6 @@
       "published": "2026-12-01T21:13:17+00:00",
       "summary": "<p>CISA's guide lands alongside similar alerts from Switzerland, Italy and Germany, each describing familiar attacks that now move faster and reach further.</p>\n<p>The post <a href=\"https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/\">AI hacking frameworks are speeding up cyberattacks in every corner of the world</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
       "author": "Greg Otto"
-    },
-    {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "published": "2026-12-01T21:09:18+00:00",
-      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "author": "Alexander Culafi"
     },
     {
       "source": "Huntress",
@@ -1881,24 +2205,6 @@
       "author": ""
     },
     {
-      "source": "Simon Willison",
-      "category": "ai_security_agentic_risk",
-      "title": "Quoting Josh Dunsterville",
-      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-      "published": "2026-12-01T16:10:18+00:00",
-      "summary": "<blockquote cite=\"https://twitter.com/neversitdull/status/2127633937069682742\"><p>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/neversitdull/status/2127633937069682742\">Josh Dunsterville</a>, responding to <a href=\"https://grok.com/news/cursor-is-now",
-      "author": ""
-    },
-    {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
-      "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-      "published": "2026-12-01T15:42:30+00:00",
-      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
-      "author": "Elizabeth Montalbano"
-    },
-    {
       "source": "Huntress",
       "category": "detection_response_operations",
       "title": "Endpoint Attack Prevention with Huntress Managed ESPM",
@@ -1933,15 +2239,6 @@
       "published": "2026-12-01T13:00:05+00:00",
       "summary": "As agentic attacks compress the time to exploit, Wiz helps teams go from investigation to verified fix in minutes at their chosen level of autonomy",
       "author": "Bandhna Bedi"
-    },
-    {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "Your First 100 Days as CISO",
-      "link": "https://horizon3.ai/downloads/ebook/your-first-100-days-ciso-guide/",
-      "published": "2026-12-01T13:00:00+00:00",
-      "summary": "A day-by-day guide for new CISOs on using offensive testing to find which weaknesses attackers can exploit, decide what to fix and what can wait, verify that fixes held, and show leadership measurable progress.",
-      "author": "Horizon3"
     },
     {
       "source": "Orca Security Research",
@@ -2025,24 +2322,6 @@
       "author": ""
     },
     {
-      "source": "CyberScoop",
-      "category": "cyber_news_breach_reporting",
-      "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
-      "link": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/",
-      "published": "2026-12-01T01:29:32+00:00",
-      "summary": "<p>The AI company’s quantum research weakens the math behind two encryption standards only slightly, and the company says there is no real-world risk to today's security.</p>\n<p>The post <a href=\"https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/\">Anthropic&#8217;s quantum research is a reason to pay attention, not a reason to worry</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-      "author": "Greg Otto"
-    },
-    {
-      "source": "Simon Willison",
-      "category": "ai_security_agentic_risk",
-      "title": "datasette 1.0a45",
-      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "published": "2026-12-01T00:04:32+00:00",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a45\">datasette 1.0a45</a></p>\n        <p>This alpha introduces a major new feature: <strong>many-to-many relationship</strong> display and editing across both tables and row pages.</p>\n<p>The <a href=\"https://docs.datasette.io/en/latest/many_to_many.html\">documentation</a> has details and screenshots, or you can watch a demo video <a href=\"https://github.com/simonw/datasette/pull/3133\">in the PR for the new",
-      "author": ""
-    },
-    {
       "source": "Recorded Future",
       "category": "threat_research_primary",
       "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
@@ -2061,24 +2340,6 @@
       "author": ""
     },
     {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-      "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-      "published": "2026-11-30T23:02:20+00:00",
-      "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the &quot;intent-based&quot; approach faces a tough test.",
-      "author": "Jeffrey Schwartz"
-    },
-    {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-      "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-      "published": "2026-11-30T22:09:52+00:00",
-      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
-      "author": "Jai Vijayan"
-    },
-    {
       "source": "Unit 42",
       "category": "threat_research_primary",
       "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
@@ -2086,15 +2347,6 @@
       "published": "2026-11-30T22:00:04+00:00",
       "summary": "<p>We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS).</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/\">The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
       "author": "Unit 42"
-    },
-    {
-      "source": "CyberScoop",
-      "category": "cyber_news_breach_reporting",
-      "title": "British man sentenced to more than 14 years in Com network sextortion case",
-      "link": "https://cyberscoop.com/beau-jack-mensforth-the-com-sextortion-sentencing/",
-      "published": "2026-11-30T20:53:55+00:00",
-      "summary": "<p>Beau-Jack Mensforth pleaded guilty to 17 charges, including blackmail, and admitted recruiting others for an online group that prosecutors say targeted young girls.</p>\n<p>The post <a href=\"https://cyberscoop.com/beau-jack-mensforth-the-com-sextortion-sentencing/\">British man sentenced to more than 14 years in Com network sextortion case</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-      "author": "Greg Otto"
     },
     {
       "source": "Orca Security Research",
@@ -2113,24 +2365,6 @@
       "published": "2026-11-30T20:17:58+00:00",
       "summary": "In this edition of Between Two Nerds Tom Uren and The Grugq talk about the rights and wrongs of China’s hackers targeting scam compounds.\n\nThis episode is also available on YouTube.",
       "author": ""
-    },
-    {
-      "source": "Simon Willison",
-      "category": "ai_security_agentic_risk",
-      "title": "Week Progress",
-      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "published": "2026-11-30T19:57:27+00:00",
-      "summary": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/week-progress\">Week Progress</a></p>\n        <p>Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.</p>\n<p><img alt=\"Week progr",
-      "author": ""
-    },
-    {
-      "source": "CyberScoop",
-      "category": "cyber_news_breach_reporting",
-      "title": "Anthropic announces six-week delay for latest frontier model to address security",
-      "link": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
-      "published": "2026-11-30T18:35:27+00:00",
-      "summary": "<p>The delay gives researchers time to develop new protections, with CEO Dario Amodei said he could delay it further “if we are not satisfied with our safety and security progress by January.”</p>\n<p>The post <a href=\"https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/\">Anthropic announces six-week delay for latest frontier model to address security </a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-      "author": "djohnson"
     },
     {
       "source": "Schneier on Security",
@@ -2158,15 +2392,6 @@
       "published": "2026-11-30T17:08:00+00:00",
       "summary": "Map workstation-to-cloud blast radius, catch rogue coding agents drifting from user intent, and stop malicious packages before they lead to  cloud breaches.",
       "author": "Omri Shoham"
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "category": "government_authoritative",
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "link": "https://isc.sans.edu/diary/rss/33556",
-      "published": "2026-11-30T16:34:34+00:00",
-      "summary": "<p>There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from <a href=\"https://dnsbunker.org/\">DNSBunker.org</a>, spotted an interesting one that does a bit more than simply obfuscate code: obfuscator&#x5b;.&#x5d;tools.</p>&#xd;",
-      "author": ""
     },
     {
       "source": "Orca Security Research",
@@ -2259,15 +2484,6 @@
       "author": "OpenSSF"
     },
     {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "10 Projects That Explain What Comes After ARTEX",
-      "link": "https://horizon3.ai/intelligence/blogs/what-comes-after-artex/",
-      "published": "2026-11-30T13:00:00+00:00",
-      "summary": "ARTEX didn't invent autonomous hacking. Ten public projects show how reverse engineering, vulnerability discovery, agent orchestration, and tool execution are converging, and what security teams should ask about each.",
-      "author": "Horizon3"
-    },
-    {
       "source": "Schneier on Security",
       "category": "practitioner_analysis",
       "title": "Reclaiming AI for the Public Good",
@@ -2284,15 +2500,6 @@
       "published": "2026-11-30T04:14:45+00:00",
       "summary": "<p>It&apos;s kinda freaky reading <a href=\"https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/\" rel=\"noreferrer\">a blog post written about my own emails</a>. It&apos;s so familiar, yet so foreign. But I do think Claude did a <em>very</em> impressive job of the readability and many other people have made comments to that effect. What a remarkable year we&</p>",
       "author": "Troy Hunt"
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "category": "government_authoritative",
-      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-      "link": "https://isc.sans.edu/diary/rss/33558",
-      "published": "2026-11-30T02:00:03+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "author": ""
     },
     {
       "source": "Risky Business News",
@@ -2430,24 +2637,6 @@
       "author": "Rodolfo Brenes"
     },
     {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "The Architecture of Self-Defending Systems",
-      "link": "https://horizon3.ai/intelligence/blogs/architecture-of-self-defending-systemsm/",
-      "published": "2026-11-25T22:30:21+00:00",
-      "summary": "Self-defending systems sense, decide, and act close to the workload instead of waiting for a ticket. See the five pieces they require and how proven attack paths can drive safe, reversible action.",
-      "author": "Snehal Antani"
-    },
-    {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "CVE-2026-123890 | Technical Details",
-      "link": "https://horizon3.ai/attack-research/vulnerabilities/cve-2026-123890/",
-      "published": "2026-11-25T22:09:46+00:00",
-      "summary": "CVE-2026-123890 is a critical VMware vCenter authentication bypass that lets an attacker with network access and no credentials obtain administrator access. It has been exploited in the wild.",
-      "author": "Horizon3"
-    },
-    {
       "source": "AWS Security Blog",
       "category": "cloud_identity_infrastructure",
       "title": "Secure agentic access to AWS with Enterprise-Managed Authorization",
@@ -2565,15 +2754,6 @@
       "author": "Sam Quakenbush"
     },
     {
-      "source": "Wiz Research",
-      "category": "cloud_identity_infrastructure",
-      "title": "Inside Agentic Offensive Frameworks: Intent IDs",
-      "link": "https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
-      "published": "2026-11-25T14:27:03+00:00",
-      "summary": "Intent IDs (iNNNN) from agentic offensive frameworks like ARTEX and Cairn are leaking into victim logs. We break down how these counters work in code, how defenders can use them to pace and deconflict attacker activity, and where the signal breaks down.",
-      "author": "Hila Ramati"
-    },
-    {
       "source": "Rapid7",
       "category": "offensive_vulnerability_research",
       "title": "Our 2026 Cybersecurity Predictions: What We Got Right, What We Got Wrong, and What Changed",
@@ -2664,15 +2844,6 @@
       "author": "Lawton Pittenger"
     },
     {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "Black Friday Change Freeze: When a Security Risk Justifies an Exception",
-      "link": "https://horizon3.ai/intelligence/blogs/black-friday-change-freeze-security-exception/",
-      "published": "2026-11-25T01:00:00+00:00",
-      "summary": "A holiday change freeze is a risk decision. Learn how proof of exploitability helps retailers justify a security exception, support the specific fix, confirm it worked, or show when the freeze should hold.",
-      "author": "Stephen Gates"
-    },
-    {
       "source": "Sysdig",
       "category": "detection_response_operations",
       "title": "How “don’t ask again” in Claude Code leaks secrets on GitHub: The click that keeps on giving",
@@ -2691,15 +2862,6 @@
       "author": "Bon Berry"
     },
     {
-      "source": "AWS Security Blog",
-      "category": "cloud_identity_infrastructure",
-      "title": "AWS Network Firewall introduces automated internet firewall mode (Preview)",
-      "link": "https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/",
-      "published": "2026-11-24T21:30:20+00:00",
-      "summary": "AWS Network Firewall now offers automated internet firewall mode (Preview). In this mode, Network Firewall applies your centrally defined rules to traffic at the internet gateway of each of your virtual private clouds (VPCs). It also performs built-in network address translation (NAT) for outbound-only connections. A subnet that reaches the internet needs only one route, […]",
-      "author": "Lawton Pittenger"
-    },
-    {
       "source": "OpenSSF Blog",
       "category": "ai_security_agentic_risk",
       "title": "Establishing the OpenSSF Japan Working Group: Connecting Japan with the Global Community",
@@ -2707,15 +2869,6 @@
       "published": "2026-11-24T19:38:09+00:00",
       "summary": "We are pleased to announce the establishment of the OpenSSF Japan Working Group (Japan WG), which will serve as a two-way bridge between stakeholders in Japan and the global OpenSSF community.",
       "author": "OpenSSF"
-    },
-    {
-      "source": "Wiz Research",
-      "category": "cloud_identity_infrastructure",
-      "title": "“Do Good Security” and Other Lessons from Wiz’s FedRAMP VDR & VER Event",
-      "link": "https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways",
-      "published": "2026-11-24T18:36:13+00:00",
-      "summary": "Key highlights from government leaders, industry experts, and the Wiz FedRAMP team from our November 12th event on modernizing vulnerability management to meet FedRAMP’s new requirements.",
-      "author": "Bryan Rosensteel"
     },
     {
       "source": "OpenSSF Blog",
@@ -2799,13 +2952,13 @@
       "author": "Jack Heysel"
     },
     {
-      "source": "Schneier on Security",
-      "category": "practitioner_analysis",
-      "title": "We Get the Infrastructure We Pay For",
-      "link": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
-      "published": "2026-11-24T12:06:50+00:00",
-      "summary": "<p><em>This essay originally appeared as part of a <a href=\"https://www.thefp.com/p/cybersecurity-terrorism-iran-china-russia-apocalypse\">round table</a> in <cite>The Free Press</cite> entitled &#8220;Is America’s Infrastructure Under Attack?&#8221;</em></p>\n<p>Microsoft, the FAA, banks, United Airlines, the NSA&#8212;it&#8217;s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they&#8217;re not the result of cyberattacks. They&#8217;r",
-      "author": "Bruce Schneier"
+      "source": "NCSC UK",
+      "category": "government_authoritative",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "published": "2026-11-24T12:00:00+00:00",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "author": ""
     },
     {
       "source": "NCSC UK",
@@ -2814,15 +2967,6 @@
       "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "published": "2026-11-24T12:00:00+00:00",
       "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "author": ""
-    },
-    {
-      "source": "NCSC UK",
-      "category": "government_authoritative",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-      "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
-      "published": "2026-11-24T12:00:00+00:00",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "author": ""
     },
     {
@@ -2862,15 +3006,6 @@
       "author": ""
     },
     {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "ARTEX Is Changing the Economics of Attack. Defenders Must Change the Economics of Validation.",
-      "link": "https://horizon3.ai/intelligence/blogs/artex-economics-of-attack-validation/",
-      "published": "2026-11-23T18:42:40+00:00",
-      "summary": "ARTEX shows how agentic offensive tools are changing the economics of attack by scaling familiar techniques across more targets with less human direction. Learn what this shift means for CISOs and why continuous, production-safe validation is becoming essential.",
-      "author": "Stephen Gates"
-    },
-    {
       "source": "Google DeepMind Blog",
       "category": "ai_security_agentic_risk",
       "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -2878,15 +3013,6 @@
       "published": "2026-11-23T16:59:40+00:00",
       "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "author": ""
-    },
-    {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "From a Cracked CEO Credential to a Potential Ransomware Path",
-      "link": "https://horizon3.ai/downloads/use-case/cracked-ceo-credential-ransomware-path/",
-      "published": "2026-11-23T16:09:50+00:00",
-      "summary": "A controlled NodeZero test cracked one CEO credential and mapped three potential downstream impacts, prompting a password change and focused remediation.",
-      "author": "Horizon3"
     },
     {
       "source": "Citizen Lab",
@@ -2979,15 +3105,6 @@
       "author": "Mika Ayenson,Gus Carlock,Kirti Sodhi,Angelo Schranko de Oliveira"
     },
     {
-      "source": "Google Project Zero",
-      "category": "offensive_vulnerability_research",
-      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
-      "link": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
-      "published": "2026-11-23T08:00:00+00:00",
-      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I deci",
-      "author": "James Forshaw"
-    },
-    {
       "source": "Huntress",
       "category": "detection_response_operations",
       "title": "Why Resilience Has to Come First",
@@ -2997,6 +3114,15 @@
       "author": ""
     },
     {
+      "source": "Google Project Zero",
+      "category": "offensive_vulnerability_research",
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "link": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "published": "2026-11-23T08:00:00+00:00",
+      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I deci",
+      "author": "James Forshaw"
+    },
+    {
       "source": "Troy Hunt",
       "category": "practitioner_analysis",
       "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
@@ -3004,15 +3130,6 @@
       "published": "2026-11-23T07:58:47+00:00",
       "summary": "<p>When I asked Claude to write the blog post below, I already knew what was in the messages it would read. Hundreds of emails back and forth with companies that had had data breaches, and some very common patterns. I knew the emails contained standoffish behaviour, deliberate delays, heavy involvement</p>",
       "author": "Troy Hunt"
-    },
-    {
-      "source": "Risky Business News",
-      "category": "practitioner_analysis",
-      "title": "Risky Bulletin: Security products start moving out of the Windows kernel",
-      "link": "https://risky.biz/RBNEWS637/",
-      "published": "2026-11-23T01:31:10+00:00",
-      "summary": "Security products start moving out of the Windows kernel, the FBI gets hacked again, the US Department of Agriculture also gets popped, and Austrian, Bulgarian, and Portuguese governments get owned too!",
-      "author": ""
     },
     {
       "source": "Recorded Future",
@@ -3123,21 +3240,12 @@
       "author": "Davis Plumlee"
     },
     {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "When the Vulnerability Backlog Stops Calling the Shots",
-      "link": "https://horizon3.ai/customer-story/law-firm-vulnerability-prioritization/",
-      "published": "2026-11-20T16:23:15+00:00",
-      "summary": "A major international law firm used six daily NodeZero tests to cut active impacts from more than 90 to two, fix 530 weaknesses, and prioritize remediation by proven exploitability.",
-      "author": "Horizon3"
-    },
-    {
-      "source": "Huntress",
+      "source": "Proofpoint Threat Insight",
       "category": "detection_response_operations",
-      "title": "Handling the NIST 800-171 Rev 3 Transition",
-      "link": "https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition",
-      "published": "2026-11-20T14:00:00+00:00",
-      "summary": "Learn how defense contractors can navigate the transition from NIST SP 800-171 Revision 2 to Revision 3 with a practical four-step approach for CMMC compliance.",
+      "title": "AI Speeds Patching, Raises Outage Risks: Expert",
+      "link": "https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert",
+      "published": "2026-11-20T12:37:59+00:00",
+      "summary": "",
       "author": ""
     },
     {
@@ -3204,24 +3312,6 @@
       "author": "OpenSSF"
     },
     {
-      "source": "Rapid7",
-      "category": "offensive_vulnerability_research",
-      "title": "CVE-2026-123890: Critical Authentication Bypass in VMware vCenter",
-      "link": "https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter",
-      "published": "2026-11-19T21:06:24+00:00",
-      "summary": "<h2 style=\"direction: ltr;\">Overview</h2><p style=\"direction: ltr;\"><span style=\"font-size: undefined;\">On November 19, 2026, Broadcom </span><a href=\"https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495\"><span style=\"font-size: undefined;\">published VMware Security Advisory VMSA-2026-0009</span></a><span style=\"font-size: undefined;\">, addressing five vulnerabilities in VMware products. The most severe of these, </span><a href=\"https://",
-      "author": "Rapid7"
-    },
-    {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "CVE-2026-114924 / CVE-2026-114925 | Technical Details",
-      "link": "https://horizon3.ai/attack-research/vulnerabilities/cve-2026-114924-cve-2026-114925/",
-      "published": "2026-11-19T19:35:51+00:00",
-      "summary": "CVE-2026-114924 and CVE-2026-114925 are critical Oracle E-Business Suite vulnerabilities that, chained, let a remote attacker with no credentials run operating system commands on the application tier over HTTP.",
-      "author": "Horizon3"
-    },
-    {
       "source": "Cisco Talos",
       "category": "threat_research_primary",
       "title": "The internet needs a nap (and you do, too)",
@@ -3229,15 +3319,6 @@
       "published": "2026-11-19T19:00:00+00:00",
       "summary": "Bill takes a break from the non-stop breaking news to promote prioritizing environmental awareness and team stability over reactive patching.",
       "author": "William Largent"
-    },
-    {
-      "source": "Horizon3 Attack Research",
-      "category": "offensive_vulnerability_research",
-      "title": "CVE-2026-132165 | Technical Details",
-      "link": "https://horizon3.ai/attack-research/vulnerabilities/cve-2026-132165/",
-      "published": "2026-11-19T17:49:52+00:00",
-      "summary": "CVE-2026-132165 is a critical remote code execution vulnerability in the Drupal core installer. Under specific conditions, an unauthenticated attacker can reach install.php and attempt to reinstall a running site.",
-      "author": "Horizon3"
     },
     {
       "source": "Graham Cluley",
@@ -3301,15 +3382,6 @@
       "published": "2026-11-19T14:00:00+00:00",
       "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Written by: Jayson Frost, Bryce Greathouse, Dhanesh Kizhakkinan, John Palmisano, Steve Rasch, Daniel Sislo, John Wolfram</span></p>\n<hr />\n<h3><span style=\"vertical-align: baseline;\">Introduction</span><strong style=\"vertical-align: baseline;\"> </strong></h3>\n<p><span style=\"vertical-align: baseline;\">On Oct. 15, 2026, Mandiant and Google Threat Intelligence Group (GTIG) </span><a href=\"https://cloud.google.com/blog",
       "author": "Mandiant"
-    },
-    {
-      "source": "Huntress",
-      "category": "detection_response_operations",
-      "title": "Detecting Timeroasting the Hard Way",
-      "link": "https://www.huntress.com/blog/detecting-timeroasting",
-      "published": "2026-11-19T14:00:00+00:00",
-      "summary": "Timeroasting leaves no authentication log, but it is not invisible. I reverse MS-SNTP's two authenticator forms to build detection that packet size cannot fool.",
-      "author": ""
     },
     {
       "source": "Cloudflare Security",
@@ -3474,6 +3546,15 @@
       "author": "LABScon"
     },
     {
+      "source": "Proofpoint Threat Insight",
+      "category": "detection_response_operations",
+      "title": "Designing for Resilience in the AI Era",
+      "link": "https://www.proofpoint.com/us/newsroom/news/designing-resilience-ai-era",
+      "published": "2026-11-18T12:27:14+00:00",
+      "summary": "",
+      "author": ""
+    },
+    {
       "source": "Cisco Talos",
       "category": "threat_research_primary",
       "title": "The challenge of defending against bulletproof dead drops on public blockchains",
@@ -3537,15 +3618,6 @@
       "author": ""
     },
     {
-      "source": "Sophos X-Ops",
-      "category": "detection_response_operations",
-      "title": "Patches released for critical ‘NGINX2Root’ vulnerabilities",
-      "link": "https://www.sophos.com/en-us/blog/patches-released-for-critical-nginx2root-vulnerabilities",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "<p><strong>Categories:</strong> Threat Research</p><p><strong>Tags:</strong> advisory, vulnerability, NGINX</p>",
-      "author": ""
-    },
-    {
       "source": "Sysdig",
       "category": "detection_response_operations",
       "title": "Announcing the Sysdig MCP Server for Monitoring",
@@ -3561,6 +3633,15 @@
       "link": "https://webflow.sysdig.com/blog/java4shell-cve-2026-114938-pre-auth-rce-in-openjdk",
       "published": "2026-11-18T00:00:00+00:00",
       "summary": "On 11/17/26, Oracle and OpenJDK shipped fixes for Java4Shell (CVE-2026-114938), a heap memory corruption bug in the AVX-512 accelerated Base64 decoder.",
+      "author": ""
+    },
+    {
+      "source": "Sophos X-Ops",
+      "category": "detection_response_operations",
+      "title": "Patches released for critical ‘NGINX2Root’ vulnerabilities",
+      "link": "https://www.sophos.com/en-us/blog/patches-released-for-critical-nginx2root-vulnerabilities",
+      "published": "2026-11-18T00:00:00+00:00",
+      "summary": "<p><strong>Categories:</strong> Threat Research</p><p><strong>Tags:</strong> advisory, vulnerability, NGINX</p>",
       "author": ""
     },
     {
@@ -3589,15 +3670,6 @@
       "published": "2026-11-17T22:01:28+00:00",
       "summary": "<p>Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed. The ecosystem producing those attacks is becoming increasingly fragmented: more ransomware brands are claiming victims, the top groups account for a smaller share of overall activity, and several major organizations are pushing back against high-value ransom demands. [&#8230;]</p>\n<p>The post <a href=\"https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/\">The State of Ransomwar",
       "author": "matthewsu@checkpoint.com"
-    },
-    {
-      "source": "Unit 42",
-      "category": "threat_research_primary",
-      "title": "Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",
-      "link": "https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/",
-      "published": "2026-11-17T20:43:14+00:00",
-      "summary": "<p>The OPTIMJACK supply chain attack demonstrates how a compromised vendor script can expose websites, highlighting the need for strict segmentation.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/\">Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
-      "author": "Sherrod DeGrippo"
     },
     {
       "source": "Cloudflare Security",
@@ -3681,6 +3753,15 @@
       "author": "Chainalysis Team"
     },
     {
+      "source": "Proofpoint Threat Insight",
+      "category": "detection_response_operations",
+      "title": "As Trump Goes to China, A.I. Tensions Surge Amid Spying and Safety Fears",
+      "link": "https://www.proofpoint.com/us/newsroom/news/trump-goes-china-ai-tensions-surge-amid-spying-and-safety-fears",
+      "published": "2026-11-17T12:31:14+00:00",
+      "summary": "",
+      "author": ""
+    },
+    {
       "source": "NCSC UK",
       "category": "government_authoritative",
       "title": "Why threat hunting should matter to every board",
@@ -3751,15 +3832,6 @@
       "published": "2026-11-17T00:08:41+00:00",
       "summary": "<p>Microsoft Threat Intelligence observed a high-volume phishing campaign using Microsoft 365 outage-themed lures to target organizations across multiple sectors worldwide.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/\">High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors</a> appeared first on <a href=\"https://www.micro",
       "author": "Shreya Kale"
-    },
-    {
-      "source": "Recorded Future",
-      "category": "threat_research_primary",
-      "title": "What Is Threat Intelligence Worth? 142 Security Teams Did the Math.",
-      "link": "https://www.recordedfuture.com/blog/threat-intelligence-roi",
-      "published": "2026-11-17T00:00:00+00:00",
-      "summary": "We surveyed 142 Recorded Future customers on the value of threat intelligence. See the highlights, then get the full ROI Report.",
-      "author": ""
     },
     {
       "source": "Sophos X-Ops",
@@ -3906,15 +3978,6 @@
       "author": "Jeremiah Jasmin"
     },
     {
-      "source": "Cisco Talos",
-      "category": "threat_research_primary",
-      "title": "ARTEX and beyond: AI-enabled penetration testing platforms",
-      "link": "https://blog.talosintelligence.com/artex-and-beyond/",
-      "published": "2026-11-13T20:57:13+00:00",
-      "summary": "AI-enabled penetration testing and red team frameworks can automate and chain reconnaissance, vulnerability testing, and follow-on actions, lowering the skill threshold for attackers and accelerating intrusions when the tools are misused.",
-      "author": "Cisco Talos"
-    },
-    {
       "source": "Cloudflare Security",
       "category": "cloud_identity_infrastructure",
       "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
@@ -3922,15 +3985,6 @@
       "published": "2026-11-13T19:26:07+00:00",
       "summary": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures.",
       "author": "Cloudforce One"
-    },
-    {
-      "source": "Elastic Security Labs",
-      "category": "detection_response_operations",
-      "title": "Inside the loop: Five AI attack frameworks that never ask permission",
-      "link": "https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex",
-      "published": "2026-11-13T16:00:00+00:00",
-      "summary": "Five agentic offensive frameworks act in bursts of two to 25 seconds, and none enforces authorization in code. What ARTEX, CyberStrikeAI, Cairn, PentAGI, and HexStrike leave in your telemetry, and the ES|QL hunt that catches them.",
-      "author": "Mika Ayenson"
     },
     {
       "source": "Chainalysis",
@@ -4160,10 +4214,10 @@
     {
       "source": "Exploit-DB",
       "category": "offensive_vulnerability_research",
-      "title": "[remote] Ruflo MCP Bridge 3.16.2 - Remote Code Execution (RCE)",
+      "title": "[remote] Ruflo MCP Bridge 3.16.2 - 'RufRoot' Unauthenticated Remote Code Execution (RCE)",
       "link": "https://www.exploit-db.com/exploits/52705",
       "published": "2026-11-11T00:00:00+00:00",
-      "summary": "Ruflo MCP Bridge 3.16.2 - Remote Code Execution (RCE)",
+      "summary": "Ruflo MCP Bridge 3.16.2 - 'RufRoot' Unauthenticated Remote Code Execution (RCE)",
       "author": ""
     },
     {
@@ -4365,15 +4419,6 @@
       "author": "OpenSSF"
     },
     {
-      "source": "OpenSSF Blog",
-      "category": "ai_security_agentic_risk",
-      "title": "Announcing Zarf 1.0: Security and Stability for Airgap Software Delivery",
-      "link": "https://openssf.org/blog/2026/11/09/announcing-zarf-1-0-security-and-stability-for-airgap-software-delivery/",
-      "published": "2026-11-09T14:01:14+00:00",
-      "summary": "Zarf 1.0 is here, bringing the v1beta1 schema, stronger package signing, and improved stability for air-gapped and constrained software delivery environments.",
-      "author": "OpenSSF"
-    },
-    {
       "source": "Datadog Security Labs",
       "category": "cloud_identity_infrastructure",
       "title": "On the hunt for ARTEX: understanding agentic attacks in AWS environments",
@@ -4464,15 +4509,6 @@
       "author": "John Strand"
     },
     {
-      "source": "Check Point Research",
-      "category": "threat_research_primary",
-      "title": "Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns",
-      "link": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/",
-      "published": "2026-11-05T17:22:06+00:00",
-      "summary": "<p>Key Points Introduction ARTEX is a Chinese open-source, AI-powered penetration testing platform designed to help security teams assess systems they own or are authorized to test. It uses large language models (LLMs) to coordinate multiple AI agents that plan tests, run security tools, and record evidence of potential vulnerabilities. Its web dashboard brings together assets, [&#8230;]</p>\n<p>The post <a href=\"https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-ca",
-      "author": "stcpresearch"
-    },
-    {
       "source": "tl;dr sec",
       "category": "practitioner_analysis",
       "title": "[tl;dr sec] #353 - A Thousand Fewer Paths to Root, Kubernetes Security Logging, Post-AI Security Floor",
@@ -4489,15 +4525,6 @@
       "published": "2026-11-05T04:36:17+00:00",
       "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
       "author": "BrianKrebs"
-    },
-    {
-      "source": "Sysdig",
-      "category": "detection_response_operations",
-      "title": "Refreshing the 555 Benchmark for Cloud Detection and Response in the AI era",
-      "link": "https://webflow.sysdig.com/blog/refreshing-the-555-benchmark-for-cloud-detection-and-response-in-the-ai-era",
-      "published": "2026-11-05T00:00:00+00:00",
-      "summary": "The 555 Benchmark for Cloud Detection and Response gives organizations a framework to meet the reality of AI-assisted attacks.",
-      "author": ""
     },
     {
       "source": "Sekoia",
@@ -4601,10 +4628,10 @@
     {
       "source": "NCSC UK",
       "category": "government_authoritative",
-      "title": "Artificial intelligence and cyber intrusion",
-      "link": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+      "link": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
       "published": "2026-11-03T12:00:00+00:00",
-      "summary": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.",
+      "summary": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience.",
       "author": ""
     },
     {
@@ -5123,19 +5150,19 @@
     {
       "source": "Exploit-DB",
       "category": "offensive_vulnerability_research",
-      "title": "[remote] Edimax BR-6478AC firmware 2.20 - Authenticated Command Injection",
+      "title": "[remote] Edimax BR-6478AC firmware 2.20 - 'setWAN' Authenticated Command Injection",
       "link": "https://www.exploit-db.com/exploits/52696",
       "published": "2026-10-21T00:00:00+00:00",
-      "summary": "Edimax BR-6478AC firmware 2.20 - Authenticated Command Injection",
+      "summary": "Edimax BR-6478AC firmware 2.20 - 'setWAN' Authenticated Command Injection",
       "author": ""
     },
     {
       "source": "Exploit-DB",
       "category": "offensive_vulnerability_research",
-      "title": "[remote] Exasol Database 7.1.30 - Command Execution",
+      "title": "[remote] Exasol Database 7.1.30 - Default Credentials / Remote Code Execution (RCE)",
       "link": "https://www.exploit-db.com/exploits/52695",
       "published": "2026-10-21T00:00:00+00:00",
-      "summary": "Exasol Database 7.1.30 - Command Execution",
+      "summary": "Exasol Database 7.1.30 - Default Credentials / Remote Code Execution (RCE)",
       "author": ""
     },
     {
@@ -5220,24 +5247,6 @@
       "author": "Kristel Faris"
     },
     {
-      "source": "Proofpoint Threat Insight",
-      "category": "detection_response_operations",
-      "title": "Proofpoint CEO Sumit Dhawan On ‘Market-Changing’ $6.3B Varonis Deal, IPO Goal",
-      "link": "https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-market-changing-63b-varonis-deal-ipo-goal",
-      "published": "2026-10-16T15:46:15+00:00",
-      "summary": "",
-      "author": ""
-    },
-    {
-      "source": "Proofpoint Threat Insight",
-      "category": "detection_response_operations",
-      "title": "Proofpoint CEO on acquiring Varonis for $6.3B: ‘Opportunities like this don’t come every day’",
-      "link": "https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-acquiring-varonis-63b-opportunities-dont-come-every-day",
-      "published": "2026-10-16T13:50:08+00:00",
-      "summary": "",
-      "author": ""
-    },
-    {
       "source": "Cloudflare Radar",
       "category": "cloud_identity_infrastructure",
       "title": "Continuous accountability for Verified bots",
@@ -5254,15 +5263,6 @@
       "published": "2026-10-15T14:30:00+00:00",
       "summary": "OSS tool to reverse binaries, apps, etc. with natural language, new hunting toolkit by Cisco Talos, testing Jev on identity resolution",
       "author": "Clint Gibler"
-    },
-    {
-      "source": "Proofpoint Threat Insight",
-      "category": "detection_response_operations",
-      "title": "Thoma Bravo's Proofpoint to buy Varonis Systems in $6.3 billion all-cash deal",
-      "link": "https://www.proofpoint.com/us/newsroom/news/thoma-bravos-proofpoint-buy-varonis-systems-63-billion-all-cash-deal",
-      "published": "2026-10-15T14:25:34+00:00",
-      "summary": "",
-      "author": ""
     },
     {
       "source": "Google Cloud Threat Intelligence",
@@ -6608,11 +6608,11 @@
     {
       "source": "CrowdStrike",
       "category": "threat_research_primary",
-      "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
-      "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
+      "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
+      "link": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
       "published": null,
       "summary": "",
-      "author": "Anne Aarness - Chris Prall"
+      "author": "Bernard Beirne - Rona Kedmi"
     },
     {
       "source": "CrowdStrike",
@@ -6622,6 +6622,24 @@
       "published": null,
       "summary": "",
       "author": "Michael Devins"
+    },
+    {
+      "source": "CrowdStrike",
+      "category": "threat_research_primary",
+      "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
+      "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
+      "published": null,
+      "summary": "",
+      "author": "Anne Aarness - Chris Prall"
+    },
+    {
+      "source": "CrowdStrike",
+      "category": "threat_research_primary",
+      "title": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
+      "link": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
+      "published": null,
+      "summary": "",
+      "author": "Travis Lowe - Bogdan Trufanda - Suraj Sahu"
     },
     {
       "source": "CrowdStrike",
@@ -6676,24 +6694,6 @@
       "published": null,
       "summary": "",
       "author": "Vanessa Villa"
-    },
-    {
-      "source": "CrowdStrike",
-      "category": "threat_research_primary",
-      "title": "CrowdStrike Accelerates the Shift to the Agentic SOC",
-      "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
-      "published": null,
-      "summary": "",
-      "author": "Ajit Sancheti"
-    },
-    {
-      "source": "CrowdStrike",
-      "category": "threat_research_primary",
-      "title": "Reprioritizing Automated Leads with CrowdStrike Signal",
-      "link": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
-      "published": null,
-      "summary": "",
-      "author": "Talha Ongun - Tom Hobson - Daniel Brown"
     }
   ]
 }
