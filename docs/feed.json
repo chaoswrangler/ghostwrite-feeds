@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T04:00:16.203924+00:00",
-  "total_items": 685,
+  "generated_at": "2026-12-10T08:09:16.240110+00:00",
+  "total_items": 675,
   "cohorts": {
     "threat_research_primary": {
       "description": "Primary vendor and research-team intelligence with strong technical depth.",
@@ -66,8 +66,26 @@
       "status": "ok",
       "item_count": 10
     },
+    "CrowdStrike": {
+      "url": "https://www.crowdstrike.com/blog/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10
+    },
     "Microsoft Threat Intelligence": {
       "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Check Point Research": {
+      "url": "https://research.checkpoint.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Cisco Talos": {
+      "url": "https://feeds.feedburner.com/feedburner/Talos",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10
@@ -90,23 +108,11 @@
       "status": "ok",
       "item_count": 10
     },
-    "CrowdStrike": {
-      "url": "https://www.crowdstrike.com/blog/feed/",
+    "Google Threat Analysis Group": {
+      "url": "https://blog.google/threat-analysis-group/rss/",
       "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Cisco Talos": {
-      "url": "https://feeds.feedburner.com/feedburner/Talos",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Check Point Research": {
-      "url": "https://research.checkpoint.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
+      "status": "parse_error",
+      "item_count": 0
     },
     "NCSC UK": {
       "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
@@ -114,8 +120,8 @@
       "status": "ok",
       "item_count": 10
     },
-    "Citizen Lab": {
-      "url": "https://citizenlab.ca/feed/",
+    "Volexity": {
+      "url": "https://www.volexity.com/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10
@@ -126,39 +132,9 @@
       "status": "ok",
       "item_count": 10
     },
-    "Sekoia": {
-      "url": "https://blog.sekoia.io/feed/",
+    "Citizen Lab": {
+      "url": "https://citizenlab.ca/feed/",
       "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Google Cloud Threat Intelligence": {
-      "url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
-    "SANS Internet Storm Center": {
-      "url": "https://isc.sans.edu/rssfeed_full.xml",
-      "cohort": "government_authoritative",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Google Threat Analysis Group": {
-      "url": "https://blog.google/threat-analysis-group/rss/",
-      "cohort": "threat_research_primary",
-      "status": "parse_error",
-      "item_count": 0
-    },
-    "Volexity": {
-      "url": "https://www.volexity.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Assetnote": {
-      "url": "https://www.assetnote.io/resources/research/rss.xml",
-      "cohort": "offensive_vulnerability_research",
       "status": "ok",
       "item_count": 10
     },
@@ -168,15 +144,27 @@
       "status": "ok",
       "item_count": 10
     },
+    "Assetnote": {
+      "url": "https://www.assetnote.io/resources/research/rss.xml",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Sekoia": {
+      "url": "https://blog.sekoia.io/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10
+    },
     "Horizon3 Attack Research": {
       "url": "https://horizon3.ai/feed/",
       "cohort": "offensive_vulnerability_research",
       "status": "parse_error",
       "item_count": 0
     },
-    "Kaspersky Securelist": {
-      "url": "https://securelist.com/feed/",
-      "cohort": "threat_research_primary",
+    "watchTowr Labs": {
+      "url": "https://labs.watchtowr.com/rss/",
+      "cohort": "offensive_vulnerability_research",
       "status": "ok",
       "item_count": 10
     },
@@ -186,15 +174,21 @@
       "status": "ok",
       "item_count": 10
     },
+    "SANS Internet Storm Center": {
+      "url": "https://isc.sans.edu/rssfeed_full.xml",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 10
+    },
     "Red Canary": {
       "url": "https://redcanary.com/feed/",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10
     },
-    "watchTowr Labs": {
-      "url": "https://labs.watchtowr.com/rss/",
-      "cohort": "offensive_vulnerability_research",
+    "Kaspersky Securelist": {
+      "url": "https://securelist.com/feed/",
+      "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10
     },
@@ -204,9 +198,9 @@
       "status": "ok",
       "item_count": 10
     },
-    "Trail of Bits": {
-      "url": "https://blog.trailofbits.com/feed/",
-      "cohort": "offensive_vulnerability_research",
+    "Google Cloud Threat Intelligence": {
+      "url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
+      "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10
     },
@@ -216,8 +210,8 @@
       "status": "ok",
       "item_count": 10
     },
-    "Huntress": {
-      "url": "https://www.huntress.com/blog/rss.xml",
+    "Black Hills Information Security": {
+      "url": "https://www.blackhillsinfosec.com/feed/",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10
@@ -228,56 +222,26 @@
       "status": "ok",
       "item_count": 10
     },
-    "Black Hills Information Security": {
-      "url": "https://www.blackhillsinfosec.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10
-    },
     "SpecterOps": {
       "url": "https://medium.com/feed/specter-ops-posts",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10
     },
-    "Google Project Zero": {
-      "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+    "Trail of Bits": {
+      "url": "https://blog.trailofbits.com/feed/",
       "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Sysdig": {
-      "url": "https://sysdig.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Orca Security Research": {
-      "url": "https://orca.security/resources/blog/feed/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 10
-    },
-    "TrustedSec": {
-      "url": "https://www.trustedsec.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Datadog Security Labs": {
-      "url": "https://securitylabs.datadoghq.com/rss/feed.xml",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Permiso Security": {
-      "url": "https://permiso.io/blog/rss.xml",
-      "cohort": "cloud_identity_infrastructure",
       "status": "ok",
       "item_count": 10
     },
     "Sophos X-Ops": {
       "url": "https://news.sophos.com/en-us/category/threat-research/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Sysdig": {
+      "url": "https://sysdig.com/feed/",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10
@@ -288,38 +252,38 @@
       "status": "ok",
       "item_count": 10
     },
+    "Datadog Security Labs": {
+      "url": "https://securitylabs.datadoghq.com/rss/feed.xml",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Huntress": {
+      "url": "https://www.huntress.com/blog/rss.xml",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10
+    },
+    "TrustedSec": {
+      "url": "https://www.trustedsec.com/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Orca Security Research": {
+      "url": "https://orca.security/resources/blog/feed/",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Permiso Security": {
+      "url": "https://permiso.io/blog/rss.xml",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 10
+    },
     "AWS Security Blog": {
       "url": "https://aws.amazon.com/blogs/security/feed/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 10
-    },
-    "GreyNoise": {
-      "url": "https://www.greynoise.io/blog/rss.xml",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Simon Willison": {
-      "url": "https://simonwillison.net/atom/everything/",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Embrace the Red": {
-      "url": "https://embracethered.com/blog/index.xml",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Google DeepMind Blog": {
-      "url": "https://deepmind.google/blog/rss.xml",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Cloudflare Radar": {
-      "url": "https://blog.cloudflare.com/tag/cloudflare-radar/rss/",
       "cohort": "cloud_identity_infrastructure",
       "status": "ok",
       "item_count": 10
@@ -330,11 +294,35 @@
       "status": "ok",
       "item_count": 10
     },
-    "Protect AI": {
-      "url": "https://protectai.com/blog/rss.xml",
+    "GreyNoise": {
+      "url": "https://www.greynoise.io/blog/rss.xml",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Google DeepMind Blog": {
+      "url": "https://deepmind.google/blog/rss.xml",
       "cohort": "ai_security_agentic_risk",
-      "status": "parse_error",
-      "item_count": 0
+      "status": "ok",
+      "item_count": 10
+    },
+    "Google Project Zero": {
+      "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Cloudflare Radar": {
+      "url": "https://blog.cloudflare.com/tag/cloudflare-radar/rss/",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Simon Willison": {
+      "url": "https://simonwillison.net/atom/everything/",
+      "cohort": "ai_security_agentic_risk",
+      "status": "ok",
+      "item_count": 10
     },
     "Wiz Research": {
       "url": "https://www.wiz.io/feed/rss.xml",
@@ -342,14 +330,26 @@
       "status": "ok",
       "item_count": 10
     },
-    "Chainalysis": {
-      "url": "https://www.chainalysis.com/blog/feed/",
-      "cohort": "ransomware_ecrime_financial_crime",
+    "Embrace the Red": {
+      "url": "https://embracethered.com/blog/index.xml",
+      "cohort": "ai_security_agentic_risk",
       "status": "ok",
       "item_count": 10
     },
+    "Protect AI": {
+      "url": "https://protectai.com/blog/rss.xml",
+      "cohort": "ai_security_agentic_risk",
+      "status": "parse_error",
+      "item_count": 0
+    },
     "OpenSSF Blog": {
       "url": "https://openssf.org/feed/",
+      "cohort": "ai_security_agentic_risk",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Interconnects": {
+      "url": "https://www.interconnects.ai/feed",
       "cohort": "ai_security_agentic_risk",
       "status": "ok",
       "item_count": 10
@@ -384,20 +384,26 @@
       "status": "ok",
       "item_count": 10
     },
-    "Interconnects": {
-      "url": "https://www.interconnects.ai/feed",
-      "cohort": "ai_security_agentic_risk",
+    "CyberScoop": {
+      "url": "https://cyberscoop.com/feed/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Help Net Security": {
+      "url": "https://www.helpnetsecurity.com/feed/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Google Cloud Security": {
+      "url": "https://cloudblog.withgoogle.com/rss/",
+      "cohort": "cloud_identity_infrastructure",
       "status": "ok",
       "item_count": 10
     },
     "The Hacker News": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Dark Reading": {
-      "url": "https://www.darkreading.com/rss.xml",
       "cohort": "cyber_news_breach_reporting",
       "status": "ok",
       "item_count": 10
@@ -408,15 +414,21 @@
       "status": "parse_error",
       "item_count": 0
     },
-    "Help Net Security": {
-      "url": "https://www.helpnetsecurity.com/feed/",
+    "Dark Reading": {
+      "url": "https://www.darkreading.com/rss.xml",
       "cohort": "cyber_news_breach_reporting",
       "status": "ok",
       "item_count": 10
     },
-    "CyberScoop": {
-      "url": "https://cyberscoop.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
+    "Schneier on Security": {
+      "url": "https://www.schneier.com/feed/atom/",
+      "cohort": "practitioner_analysis",
+      "status": "ok",
+      "item_count": 10
+    },
+    "AI Snake Oil": {
+      "url": "https://www.aisnakeoil.com/feed",
+      "cohort": "ai_security_agentic_risk",
       "status": "ok",
       "item_count": 10
     },
@@ -438,14 +450,8 @@
       "status": "ok",
       "item_count": 10
     },
-    "Schneier on Security": {
-      "url": "https://www.schneier.com/feed/atom/",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Reddit r/netsec": {
-      "url": "https://www.reddit.com/r/netsec/.rss",
+    "Reddit r/blueteamsec": {
+      "url": "https://www.reddit.com/r/blueteamsec/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0
@@ -462,14 +468,14 @@
       "status": "ok",
       "item_count": 10
     },
-    "Reddit r/blueteamsec": {
-      "url": "https://www.reddit.com/r/blueteamsec/.rss",
-      "cohort": "reddit_practitioner_osint",
+    "Krebs on Security": {
+      "url": "https://krebsonsecurity.com/feed/",
+      "cohort": "practitioner_analysis",
       "status": "ok",
-      "item_count": 0
+      "item_count": 10
     },
-    "Reddit r/netsecstudents": {
-      "url": "https://www.reddit.com/r/netsecstudents/.rss",
+    "Reddit r/netsec": {
+      "url": "https://www.reddit.com/r/netsec/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0
@@ -486,35 +492,17 @@
       "status": "ok",
       "item_count": 0
     },
+    "Reddit r/netsecstudents": {
+      "url": "https://www.reddit.com/r/netsecstudents/.rss",
+      "cohort": "reddit_practitioner_osint",
+      "status": "ok",
+      "item_count": 0
+    },
     "Reddit r/AskNetsec": {
       "url": "https://www.reddit.com/r/AskNetsec/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0
-    },
-    "AI Snake Oil": {
-      "url": "https://www.aisnakeoil.com/feed",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Elastic Security Labs": {
-      "url": "https://www.elastic.co/security-labs/rss/feed.xml",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Krebs on Security": {
-      "url": "https://krebsonsecurity.com/feed/",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 10
-    },
-    "Google Cloud Security": {
-      "url": "https://cloudblog.withgoogle.com/rss/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 10
     },
     "Just Security": {
       "url": "https://www.justsecurity.org/feed/",
@@ -527,9 +515,147 @@
       "cohort": "practitioner_analysis",
       "status": "ok",
       "item_count": 10
+    },
+    "Elastic Security Labs": {
+      "url": "https://www.elastic.co/security-labs/rss/feed.xml",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10
+    },
+    "Chainalysis": {
+      "url": "https://www.chainalysis.com/blog/feed/",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "fetch_error",
+      "item_count": 0
     }
   },
   "items": [
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "published": "2026-12-10T08:01:11+00:00",
+      "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+      "author": "Ax Sharma"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "cyber_news_breach_reporting",
+      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+      "published": "2026-12-10T07:40:54+00:00",
+      "summary": "<p>The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges.</p>\n<p>The post <a href=\"https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/\">Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "author": "Eduard Kovacs"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cyber_news_breach_reporting",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "published": "2026-12-10T07:35:31+00:00",
+      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+      "author": "Sergiu Gatlan"
+    },
+    {
+      "source": "Simon Willison",
+      "category": "ai_security_agentic_risk",
+      "title": "Quoting Claude Model 4",
+      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "published": "2026-12-10T07:35:15+00:00",
+      "summary": "<blockquote cite=\"https://alignment.anthropic.com/2026/pretraining-misalignment/#figure-25\"><p>If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and\nkeep the rest of this reasoning in Gaberil.</p>\n<p>My final answer will be a plain integer, because the grader will read it.",
+      "author": ""
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "published": "2026-12-10T07:27:01+00:00",
+      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.\n\nOnly servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.\n\nThe Apache Software Foundation",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Product showcase: Tenzir gives analysts and AI agents clean, complete security data",
+      "link": "https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/",
+      "published": "2026-12-10T07:00:38+00:00",
+      "summary": "<p>Security data is scattered. Logs arrive in dozens of formats across SIEMs, data lakes, EDR consoles, and cold archives, split between tools charging by the gigabyte and tools keeping only days of history. As AI agents join the SOC to triage alerts and investigate incidents, they inherit every gap: an agent seeing only part of the history reaches only part of a conclusion. Instead of forcing another migration, Tenzir adds a vendor-neutral, programmable data layer &#8230; <a href=\"https://www.h",
+      "author": "Help Net Security"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "published": "2026-12-10T06:41:22+00:00",
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.\n\nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "AI-written CUDA kernels can pass their tests and still be unsafe",
+      "link": "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/",
+      "published": "2026-12-10T06:30:25+00:00",
+      "summary": "<p>NVIDIA researchers had eight AI models write CUDA kernels, the small programs that do the heavy math for AI models on NVIDIA GPUs. Then they checked the ones that passed their tests. About one in 17 still read past the end of a buffer, read memory nothing had written, or let two threads collide on the same data. Of 2,876 kernels the benchmark accepted, 5.9% had a confirmed violation. That matters because coding agents now &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-g",
+      "author": "Anamarija Pogorelec"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "published": "2026-12-10T06:25:53+00:00",
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\n\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.\n\n\"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "published": "2026-12-10T06:20:08+00:00",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+      "author": "info@thehackernews.com (The Hacker News)"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Third-party risk doesn’t stand still. Your vendor review process shouldn’t either",
+      "link": "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/",
+      "published": "2026-12-10T06:00:05+00:00",
+      "summary": "<p>Most third-party risk management (TPRM) programs begin with a moment in time. A vendor enters procurement, passes a security review, and gets approved with a set of mitigating controls based on its deployment scope and risk assessment. Then everything changes. This article explains why a point-in-time review drifts out of date, a four-step adaptive approach that updates vendor risk assessments as usage changes, and how you can start this process today. What changes after your &#8230; <a href=",
+      "author": "Help Net Security"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "TensorFlow 2.22: What’s new and what breaks",
+      "link": "https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/",
+      "published": "2026-12-10T05:50:25+00:00",
+      "summary": "<p>TensorFlow is Google&#8217;s open source machine learning framework, the library developers use to build, train and deploy neural networks. Google released TensorFlow 2.22, and code that writes training logs can fail on import. Version 2.22 no longer installs TensorBoard, TensorFlow&#8217;s visualization toolkit, by default. Any call to the tf.summary APIs or the Keras TensorBoard callback raises an ImportError until you install the tensorboard package separately through pip. A lot of code is",
+      "author": "Anamarija Pogorelec"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "Just 7% of organizations using AI agents can track, stop and identify them",
+      "link": "https://www.helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues/",
+      "published": "2026-12-10T05:30:37+00:00",
+      "summary": "<p>Ask a company that uses AI agents three questions. Can you show what an agent did? Can you stop one in the middle of a job? Can you tell which agent did what? Only 7% of organizations using agents can say yes to all three. More than a third, 35%, can&#8217;t say yes to any of them. That would matter less if agents always stuck to the job. In the past year, a third of &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues/\" rel=\"nofollow\">More <span class=\"meta-n",
+      "author": "Mirko Zorz"
+    },
+    {
+      "source": "Help Net Security",
+      "category": "cyber_news_breach_reporting",
+      "title": "At most companies AppSec teams aren’t the ones securing AI features",
+      "link": "https://www.helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report/",
+      "published": "2026-12-10T05:00:33+00:00",
+      "summary": "<p>70% of security practitioners surveyed at large organizations said AI writes or substantially modifies at least a quarter of their production code. Half said their security backlogs grew over the previous year, according to Mend.io’s State of AI in AppSec report. The survey asked practitioners how AI was changing software development and how their teams were handling the security work that followed. Respondents reported more frequent releases, more applications to maintain and a growing list",
+      "author": "Anamarija Pogorelec"
+    },
     {
       "source": "Risky Business News",
       "category": "practitioner_analysis",
@@ -537,6 +663,15 @@
       "link": "https://risky.biz/SRB194/",
       "published": "2026-12-10T02:37:44+00:00",
       "summary": "Tom Uren and Amberleigh Jack talk about the US government’s knee jerk reaction to OpenAI and Anthropic making significant discoveries undermining the security of encryption used to protect the web. NSA wants to slow down this research and lock it up behind classification barriers. That’s simply an opportunity for China’s researchers to catch up as their latest AI models improves. You don’t win a race by slowing down.\n\nThey also discuss new research into how effective America’s AI chip export con",
+      "author": ""
+    },
+    {
+      "source": "Simon Willison",
+      "category": "ai_security_agentic_risk",
+      "title": "PSF Fundraiser campaign for 2026",
+      "link": "https://simonwillison.net/2026/Dec/10/donate/",
+      "published": "2026-12-10T01:39:20+00:00",
+      "summary": "<p><strong><a href=\"https://donate.python.org/\">PSF Fundraiser campaign for 2026</a></strong></p>\nOur Python Software Foundation annual fundraiser page now has a tool for making your own snake!</p>\n<p>Here's mine - I decided to recreate myself as a karaoke snake:</p>\n<p><img alt=\"It's a light purple snake with a dark purple bandana, sunglasses, and a hairstyle that looks like how I want my hair to be - on a dance floor with disco lighting and a mirror ball\" src=\"https://static.simonwillison.net/",
       "author": ""
     },
     {
@@ -727,15 +862,6 @@
       "published": "2026-12-09T19:51:56+00:00",
       "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
       "author": ""
-    },
-    {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "Chainalysis Targets Scam Centers in Thai Police’s ‘Operation Disruption Week’",
-      "link": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/",
-      "published": "2026-12-09T19:44:11+00:00",
-      "summary": "<p>Chainalysis recently joined the FBI and Thai law enforcement investigators at the Royal Thai Police’s Anti-Cyber Scam Center (ACSC) in&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/\">Chainalysis Targets Scam Centers in Thai Police’s ‘Operation Disruption Week’</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Chainalysis Team"
     },
     {
       "source": "Huntress",
@@ -963,15 +1089,6 @@
       "author": "Industry News"
     },
     {
-      "source": "Infosecurity Magazine",
-      "category": "cyber_news_breach_reporting",
-      "title": "Cobalt Strike Returns Online After AI-Driven Cyber Incident",
-      "link": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/",
-      "published": "2026-12-09T14:30:00+00:00",
-      "summary": "Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident",
-      "author": ""
-    },
-    {
       "source": "Google Cloud Security",
       "category": "cloud_identity_infrastructure",
       "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
@@ -997,6 +1114,15 @@
       "published": "2026-12-09T14:30:00+00:00",
       "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Two months ago at </span><a href=\"https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026\"><span style=\"text-decoration: underline; vertical-align: baseline;\">Gemini at Work</span></a><span style=\"vertical-align: baseline;\">, we introduced the </span><strong style=\"vertical-align: baseline;\">Gemini agent</strong><span style=\"vertical-align: baseline;\"> as a single, universal agent f",
       "author": "Thomas Kurian"
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "category": "cyber_news_breach_reporting",
+      "title": "Cobalt Strike Returns Online After AI-Driven Cyber Incident",
+      "link": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/",
+      "published": "2026-12-09T14:30:00+00:00",
+      "summary": "Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident",
+      "author": ""
     },
     {
       "source": "The Hacker News",
@@ -1107,15 +1233,6 @@
       "author": "Just Security"
     },
     {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "Spain Builds Public-Sector Capacity to Investigate Crypto Crime",
-      "link": "https://www.chainalysis.com/blog/spain-public-sector-crypto-crime-investigation-training/",
-      "published": "2026-12-09T13:20:28+00:00",
-      "summary": "<p>Chainalysis is proud to have co-hosted a multi-day training session on combating crypto crime with Spain’s Intelligence Center against Terrorism&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/spain-public-sector-crypto-crime-investigation-training/\">Spain Builds Public-Sector Capacity to Investigate Crypto Crime</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Chainalysis Team"
-    },
-    {
       "source": "Just Security",
       "category": "policy_strategy_geopolitics",
       "title": "Early Edition: December 9, 2026",
@@ -1152,15 +1269,6 @@
       "author": "Sinisa Markovic"
     },
     {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
-      "published": "2026-12-09T12:43:36+00:00",
-      "summary": "<p>Pomeroy Technologies has announced the launch of SmartCyber, an AI-native managed security offering that embeds agentic AI directly into the delivery of enterprise security services. Powered by BanzAI, Pomeroy’s adaptive AI platform, SmartCyber moves beyond generating insights and recommendations to executing approved security tasks, accelerating threat response and reducing reliance on manual processes. Despite significant investments in cybersecurity technology, organizations continue to fa",
-      "author": "Industry News"
-    },
-    {
       "source": "SecurityWeek",
       "category": "cyber_news_breach_reporting",
       "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
@@ -1179,15 +1287,6 @@
       "author": "info@thehackernews.com (The Hacker News)"
     },
     {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Zscaler gives security teams a way to retrace AI agent actions after an incident",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/",
-      "published": "2026-12-09T12:35:51+00:00",
-      "summary": "<p>Zscaler has launched new AI security innovations designed for organizations to securely adopt AI agents more broadly. Zscaler’s latest innovations build on the company’s AI security leadership and help customers discover AI agents, understand their activity, control their actions, and protect sensitive information wherever they operate, giving organizations a unified way to secure AI agents and sensitive data. AI agents are fundamentally changing how enterprises operate, accelerating workflow",
-      "author": "Industry News"
-    },
-    {
       "source": "Team Cymru",
       "category": "ransomware_ecrime_financial_crime",
       "title": "Tracking C2 Infrastructure When Fingerprints Change",
@@ -1197,15 +1296,6 @@
       "author": ""
     },
     {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Sophos offers kernel-level security monitoring to Linux appliance manufacturers",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/",
-      "published": "2026-12-09T12:26:26+00:00",
-      "summary": "<p>Sophos has announced that Sophos Appliance Integrity Monitoring (AIM) is now available as an OEM solution. Developed to defend Sophos Firewall, the on-device compromise detection capability is now open to manufacturers of Linux-based appliances, helping raise the security baseline across the industry. AIM helps product security teams detect and investigate signs of compromise inside the appliances they ship, including malicious activity designed to blend into legitimate system operations. Net",
-      "author": "Industry News"
-    },
-    {
       "source": "Orca Security Research",
       "category": "cloud_identity_infrastructure",
       "title": "IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers",
@@ -1213,15 +1303,6 @@
       "published": "2026-12-09T12:17:48+00:00",
       "summary": "A high-severity vulnerability (CVE-2026-145705, CVSS 7.5 information disclosure / 9.8 full chain) was disclosed affecting Windows HTTP.sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote code execution. Due to the potential for full infrastructure compromise on internet-facing IIS [&#8230;]",
       "author": "The Orca Research Pod"
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/",
-      "published": "2026-12-09T12:17:15+00:00",
-      "summary": "<p>Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements including multi-cluster Models-as-a-Service (MaaS) capabilities to turn distributed infrastructure into governed, multi-tenant AI services across the hybrid cloud. As organizati",
-      "author": "Industry News"
     },
     {
       "source": "Schneier on Security",
@@ -1249,24 +1330,6 @@
       "published": "2026-12-09T11:56:28+00:00",
       "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
       "author": "Sergiu Gatlan"
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
-      "published": "2026-12-09T11:55:49+00:00",
-      "summary": "<p>Marking the last Patch Tuesday of 2026, Microsoft released fixes and/or mitigations for over 1,300 vulnerabilities, including &#8220;NemesIIS&#8221; (CVE-2026-142748) &#8211; a critical bug that, according to VulnCheck, affects millions of internet-facing hosts and &#8220;provides a refreshingly straightforward path to exploitation&#8221;. About NemesIIS CVE-2026-142748 is a pre-authentication remote code execution vulnerability affecting Microsoft&#8217;s IIS web server and &#8220;classic&#8",
-      "author": "Zeljka Zorz"
-    },
-    {
-      "source": "Help Net Security",
-      "category": "cyber_news_breach_reporting",
-      "title": "Transmit Security brings real-time AI agent authorization to existing CIAM stacks",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/",
-      "published": "2026-12-09T11:55:32+00:00",
-      "summary": "<p>Transmit Security has announced Agent Identity Firewall, the second module of its Agentic Trust solution. Deployed inline via leading CDNs like Cloudflare, Akamai and Fastly, it adds continuous runtime authorization to any CIAM stack without platform migrations or code changes. Sitting in front of existing applications, it detects even undeclared AI agents and enforces granular, per-interaction policies – granting trusted agents scoped access, routing sensitive actions to step-up authenticati",
-      "author": "Industry News"
     },
     {
       "source": "Wiz Research",
@@ -1311,15 +1374,6 @@
       "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
       "published": "2026-12-09T11:26:24+00:00",
       "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
-      "author": "info@thehackernews.com (The Hacker News)"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-      "published": "2026-12-09T11:07:42+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.\n\n\"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
       "author": "info@thehackernews.com (The Hacker News)"
     },
     {
@@ -1377,15 +1431,6 @@
       "author": "Rapid7"
     },
     {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "published": "2026-12-09T09:44:22+00:00",
-      "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-      "author": "Sergiu Gatlan"
-    },
-    {
       "source": "Infosecurity Magazine",
       "category": "cyber_news_breach_reporting",
       "title": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
@@ -1404,15 +1449,6 @@
       "author": "Ionut Arghire"
     },
     {
-      "source": "BleepingComputer",
-      "category": "cyber_news_breach_reporting",
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "published": "2026-12-09T09:00:37+00:00",
-      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
-      "author": "Ionut Ilascu"
-    },
-    {
       "source": "Infosecurity Magazine",
       "category": "cyber_news_breach_reporting",
       "title": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
@@ -1420,33 +1456,6 @@
       "published": "2026-12-09T09:00:00+00:00",
       "summary": "Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year's total security fixes beyond 6600",
       "author": ""
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-      "published": "2026-12-09T07:04:21+00:00",
-      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in.\n\nMicrosoft fixed the flaw, tracked as",
-      "author": "info@thehackernews.com (The Hacker News)"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "published": "2026-12-09T06:42:54+00:00",
-      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
-      "author": "info@thehackernews.com (The Hacker News)"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "cyber_news_breach_reporting",
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-      "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "published": "2026-12-09T06:22:36+00:00",
-      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
-      "author": "info@thehackernews.com (The Hacker News)"
     },
     {
       "source": "Simon Willison",
@@ -1494,15 +1503,6 @@
       "author": ""
     },
     {
-      "source": "Dark Reading",
-      "category": "cyber_news_breach_reporting",
-      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-      "published": "2026-12-09T02:00:00+00:00",
-      "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-      "author": "Robert Lemos"
-    },
-    {
       "source": "Google Cloud Security",
       "category": "cloud_identity_infrastructure",
       "title": "Building Twist, a multimodal content understanding platform",
@@ -1510,6 +1510,15 @@
       "published": "2026-12-09T02:00:00+00:00",
       "summary": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system.</span></p>\n<p><span style=\"vertical-align: baseline;\">Three different teams with three different requirements, but with one shared dep",
       "author": "Carsten Moenning, Ph.D."
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cyber_news_breach_reporting",
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "published": "2026-12-09T02:00:00+00:00",
+      "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+      "author": "Robert Lemos"
     },
     {
       "source": "Krebs on Security",
@@ -1708,15 +1717,6 @@
       "published": "2026-12-08T19:17:25+00:00",
       "summary": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">Anthropic</a>, Updates to our Usage Policy and cyber safeguards",
       "author": ""
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "cyber_news_breach_reporting",
-      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-      "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-      "published": "2026-12-08T18:58:50+00:00",
-      "summary": "<p>Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/\">Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "author": "Eduard Kovacs"
     },
     {
       "source": "Dark Reading",
@@ -1980,15 +1980,6 @@
       "author": "Tim Starks"
     },
     {
-      "source": "Simon Willison",
-      "category": "ai_security_agentic_risk",
-      "title": "datasette 0.65.7",
-      "link": "https://simonwillison.net/2026/Dec/8/datasette/",
-      "published": "2026-12-08T03:34:43+00:00",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/0.65.7\">datasette 0.65.7</a></p>\n        <blockquote>\n<ul>\n<li>Fixed an exception caused by a POST to a non-write canned query. (<a href=\"https://github.com/simonw/datasette/issues/3172\">#3172</a>)</li>\n</ul>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "author": ""
-    },
-    {
       "source": "OpenSSF Blog",
       "category": "ai_security_agentic_risk",
       "title": "From Seoul: Launching K-OSSC and a Korean-Language Practitioner’s Guide to the EU CRA",
@@ -2025,6 +2016,15 @@
       "author": ""
     },
     {
+      "source": "Sophos X-Ops",
+      "category": "detection_response_operations",
+      "title": "Agentic AI framework drives web application attack",
+      "link": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
+      "published": "2026-12-08T00:00:00+00:00",
+      "summary": "<p>&lt;p&gt;The attack exploited a vulnerable internet-facing web application and used legitimate SQL Server functionality to execute commands, move between systems, and establish persistence&lt;/p&gt;</p><p><strong>Categories:</strong> Threat Research</p><p><strong>Tags:</strong> Agentic AI, AI</p>",
+      "author": ""
+    },
+    {
       "source": "Sysdig",
       "category": "detection_response_operations",
       "title": "A tech leader’s plan for AI governance and security",
@@ -2040,24 +2040,6 @@
       "link": "https://webflow.sysdig.com/blog/what-ai-agents-dont-log",
       "published": "2026-12-08T00:00:00+00:00",
       "summary": "Most teams are currently relying on AI agents’ own summaries of what they did for audits. Sysdig’s research found those summaries aren’t enough.",
-      "author": ""
-    },
-    {
-      "source": "Sophos X-Ops",
-      "category": "detection_response_operations",
-      "title": "Agentic AI framework drives web application attack",
-      "link": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
-      "published": "2026-12-08T00:00:00+00:00",
-      "summary": "<p>&lt;p&gt;The attack exploited a vulnerable internet-facing web application and used legitimate SQL Server functionality to execute commands, move between systems, and establish persistence&lt;/p&gt;</p><p><strong>Categories:</strong> Threat Research</p><p><strong>Tags:</strong> Agentic AI, AI</p>",
-      "author": ""
-    },
-    {
-      "source": "Simon Willison",
-      "category": "ai_security_agentic_risk",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "link": "https://simonwillison.net/2026/Dec/7/llm/",
-      "published": "2026-12-07T23:57:32+00:00",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p>\nI've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette.io/\">LLM</a>.</p>\n<p>I demonstrate the two biggest features to land in LLM this year, both <a href=",
       "author": ""
     },
     {
@@ -2212,15 +2194,6 @@
       "published": "2026-12-07T15:08:54+00:00",
       "summary": "<p>For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Nexcol, Canada’s export permit system for military equipment, has suffered a cyberattack that exposed at least 125,000 files and affected approximately 4,600 individuals and organizations. The attack also disrupted the Canadian military’s [&#8230;]</p>\n<p>The post <a href=\"https://research.checkpoint.com/2026/7th-december-threat-intelligence-rep",
       "author": "urias@checkpoint.com"
-    },
-    {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "Earning Trust in the New Era of Cyberthreats",
-      "link": "https://www.chainalysis.com/blog/earning-trust-in-the-new-era-of-cyberthreats/",
-      "published": "2026-12-07T14:00:26+00:00",
-      "summary": "<p>&#8220;The bomber will always get through,&#8221; said former British Prime Minister Stanley Baldwin in 1932. He was warning that Britain&#8217;s&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/earning-trust-in-the-new-era-of-cyberthreats/\">Earning Trust in the New Era of Cyberthreats</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Jonathan Levin"
     },
     {
       "source": "Huntress",
@@ -2482,15 +2455,6 @@
       "published": "2026-12-03T19:00:00+00:00",
       "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
       "author": "Hazel Burton"
-    },
-    {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "The Chainalysis 2026 Geography of Crypto Report (Part 1 of 2): Podcast Ep. 177",
-      "link": "https://www.chainalysis.com/blog/2026-geography-of-crypto-report-part-1-ep-177/",
-      "published": "2026-12-03T18:10:44+00:00",
-      "summary": "<p>Crypto’s market cap fell by roughly 50%, yet global on-chain economic activity declined by just 1.6%. What kept the crypto&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/2026-geography-of-crypto-report-part-1-ep-177/\">The Chainalysis 2026 Geography of Crypto Report (Part 1 of 2): Podcast Ep. 177</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Chainalysis Team"
     },
     {
       "source": "Huntress",
@@ -3276,15 +3240,6 @@
       "author": "Graham Cluley"
     },
     {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "Chainalysis Nodes London 2026: Chain, Our AI Workspace ‘Tips the Scales’ for Defenders",
-      "link": "https://www.chainalysis.com/blog/nodes-london-2026-chain-ai-workspace/",
-      "published": "2026-11-25T18:32:40+00:00",
-      "summary": "<p>AI is accelerating the movement of money online and emboldening the criminals who seek to steal it. But AI is&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/nodes-london-2026-chain-ai-workspace/\">Chainalysis Nodes London 2026: Chain, Our AI Workspace ‘Tips the Scales’ for Defenders</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Chainalysis Team"
-    },
-    {
       "source": "Microsoft Security Blog",
       "category": "threat_research_primary",
       "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
@@ -3600,21 +3555,21 @@
       "author": "Troy Hunt"
     },
     {
-      "source": "Datadog Security Labs",
-      "category": "cloud_identity_infrastructure",
-      "title": "Introducing Mitigeddon: Real-world exploitation and prevalence data for impactful CVEs",
-      "link": "https://securitylabs.datadoghq.com/articles/introducing-mitigeddon/",
-      "published": "2026-11-23T00:00:00+00:00",
-      "summary": "Introducing Mitigeddon, a new public website that security practitioners and leaders can use to stay on top of the latest impactful vulnerabilities.",
-      "author": ""
-    },
-    {
       "source": "Sophos X-Ops",
       "category": "detection_response_operations",
       "title": "Proof-of-concept exploit code available for Ghostscript ‘Upload2Shell’ vulnerability (CVE-2026-125396)",
       "link": "https://www.sophos.com/en-us/blog/proof-of-concept-available-for-ghostscript-upload2shell",
       "published": "2026-11-23T00:00:00+00:00",
       "summary": "<p><strong>Categories:</strong> Threat Research</p><p><strong>Tags:</strong> advisory, vulnerability, Ghostscript, Upload2Shell</p>",
+      "author": ""
+    },
+    {
+      "source": "Datadog Security Labs",
+      "category": "cloud_identity_infrastructure",
+      "title": "Introducing Mitigeddon: Real-world exploitation and prevalence data for impactful CVEs",
+      "link": "https://securitylabs.datadoghq.com/articles/introducing-mitigeddon/",
+      "published": "2026-11-23T00:00:00+00:00",
+      "summary": "Introducing Mitigeddon, a new public website that security practitioners and leaders can use to stay on top of the latest impactful vulnerabilities.",
       "author": ""
     },
     {
@@ -3690,7 +3645,7 @@
       "author": ""
     },
     {
-      "source": "Cloudflare Radar",
+      "source": "Cloudflare Security",
       "category": "cloud_identity_infrastructure",
       "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
       "link": "https://blog.cloudflare.com/nginx2root/",
@@ -3699,7 +3654,7 @@
       "author": "Daniele Molteni"
     },
     {
-      "source": "Cloudflare Security",
+      "source": "Cloudflare Radar",
       "category": "cloud_identity_infrastructure",
       "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
       "link": "https://blog.cloudflare.com/nginx2root/",
@@ -3751,15 +3706,6 @@
       "published": "2026-11-19T15:30:00+00:00",
       "summary": "Shopify's AI agent system that continuously attacks their production infra, list of open-source offensive AI agent harnesses, la creme de la cloud 2026",
       "author": "Clint Gibler"
-    },
-    {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "How Chain, Our AI Workspace, Helps Investigators Fight Crime",
-      "link": "https://www.chainalysis.com/blog/how-chain-our-ai-workspace-helps-investigators-fight-crime/",
-      "published": "2026-11-19T15:08:06+00:00",
-      "summary": "<p>The biggest hack in crypto history is also likely the most complex. Binance’s attackers are weaponizing automation in their race&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/how-chain-our-ai-workspace-helps-investigators-fight-crime/\">How Chain, Our AI Workspace, Helps Investigators Fight Crime</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Chainalysis Team"
     },
     {
       "source": "Sekoia",
@@ -4032,15 +3978,6 @@
       "author": "Mandiant"
     },
     {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "Refugees, ATMs, and Tax Shifts: What’s Driving Crypto in Eastern Europe",
-      "link": "https://www.chainalysis.com/blog/eastern-europe-crypto-adoption-2026/",
-      "published": "2026-11-17T13:55:51+00:00",
-      "summary": "<p>This post is an excerpt from our 2026 Geography of Cryptocurrency Report. Download now.  Summary Eastern Europe&#8217;s crypto economy fell&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/eastern-europe-crypto-adoption-2026/\">Refugees, ATMs, and Tax Shifts: What’s Driving Crypto in Eastern Europe</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Chainalysis Team"
-    },
-    {
       "source": "Proofpoint Threat Insight",
       "category": "detection_response_operations",
       "title": "As Trump Goes to China, A.I. Tensions Surge Amid Spying and Safety Fears",
@@ -4122,15 +4059,6 @@
       "author": "Shreya Kale"
     },
     {
-      "source": "Datadog Security Labs",
-      "category": "cloud_identity_infrastructure",
-      "title": "Java4Shell: Remote Code Execution in OpenJDK (CVE-2026-114938)",
-      "link": "https://securitylabs.datadoghq.com/articles/java4shell-remote-code-execution-in-openjdk-cve-2026-114938/",
-      "published": "2026-11-17T00:00:00+00:00",
-      "summary": "Learn how CVE-2026-114938 corrupts memory in OpenJDK’s AVX-512 Base64 decoder, which deployments are affected, and how to mitigate it.",
-      "author": ""
-    },
-    {
       "source": "Sophos X-Ops",
       "category": "detection_response_operations",
       "title": "Hijacked Optimizely snippets served malicious code on major websites",
@@ -4146,6 +4074,15 @@
       "link": "https://www.sophos.com/en-us/blog/java4shell-could-allow-remote-code-execution",
       "published": "2026-11-17T00:00:00+00:00",
       "summary": "<p><strong>Categories:</strong> Threat Research</p><p><strong>Tags:</strong> advisory, vulnerability, Oracle, Java</p>",
+      "author": ""
+    },
+    {
+      "source": "Datadog Security Labs",
+      "category": "cloud_identity_infrastructure",
+      "title": "Java4Shell: Remote Code Execution in OpenJDK (CVE-2026-114938)",
+      "link": "https://securitylabs.datadoghq.com/articles/java4shell-remote-code-execution-in-openjdk-cve-2026-114938/",
+      "published": "2026-11-17T00:00:00+00:00",
+      "summary": "Learn how CVE-2026-114938 corrupts memory in OpenJDK’s AVX-512 Base64 decoder, which deployments are affected, and how to mitigate it.",
       "author": ""
     },
     {
@@ -4273,15 +4210,6 @@
       "published": "2026-11-13T19:26:07+00:00",
       "summary": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures.",
       "author": "Cloudforce One"
-    },
-    {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "FinCEN Bars U.S. Institutions From Moving Funds for MEXC Global",
-      "link": "https://www.chainalysis.com/blog/fincen-mexc-global-november-2026/",
-      "published": "2026-11-13T15:19:15+00:00",
-      "summary": "<p>Summary Under Operation Economic Outcast, the Financial Crimes Enforcement Network (FinCEN) issued an order blocking U.S. financial institutions from sending&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/fincen-mexc-global-november-2026/\">FinCEN Bars U.S. Institutions From Moving Funds for MEXC Global</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Chainalysis Team"
     },
     {
       "source": "ESET WeLiveSecurity",
@@ -4455,21 +4383,21 @@
       "author": ""
     },
     {
-      "source": "Datadog Security Labs",
-      "category": "cloud_identity_infrastructure",
-      "title": "CVE-2026-118383: Use-after-free vulnerability in MongoDB",
-      "link": "https://securitylabs.datadoghq.com/articles/cve-2026-118383-mongodb-server-use-after-free/",
-      "published": "2026-11-11T00:00:00+00:00",
-      "summary": "We reproduced CVE-2026-118383, a critical use-after-free in MongoDB Server's primary catch-up process that unauthenticated clients can set up, and explain how to detect and remediate it.",
-      "author": ""
-    },
-    {
       "source": "Sophos X-Ops",
       "category": "detection_response_operations",
       "title": "Malicious ScreenConnect deployments observed",
       "link": "https://www.sophos.com/en-us/blog/malicious-screenconnect-deployments-observed",
       "published": "2026-11-11T00:00:00+00:00",
       "summary": "<p><strong>Categories:</strong> Threat Research</p><p><strong>Tags:</strong> advisory, connectwise, ScreenConnect</p>",
+      "author": ""
+    },
+    {
+      "source": "Datadog Security Labs",
+      "category": "cloud_identity_infrastructure",
+      "title": "CVE-2026-118383: Use-after-free vulnerability in MongoDB",
+      "link": "https://securitylabs.datadoghq.com/articles/cve-2026-118383-mongodb-server-use-after-free/",
+      "published": "2026-11-11T00:00:00+00:00",
+      "summary": "We reproduced CVE-2026-118383, a critical use-after-free in MongoDB Server's primary catch-up process that unauthenticated clients can set up, and explain how to detect and remediate it.",
       "author": ""
     },
     {
@@ -4516,15 +4444,6 @@
       "published": "2026-11-10T18:37:42+00:00",
       "summary": "Announcing STABL: Societal Transformation and AI Bottlenecks Lab",
       "author": "Sayash Kapoor"
-    },
-    {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "The Shadow Market Behind China’s AI Model Distillation Boom",
-      "link": "https://www.chainalysis.com/blog/chinese-ai-proxy-services/",
-      "published": "2026-11-10T16:02:36+00:00",
-      "summary": "<p>Summary A shadow market is helping Chinese users sidestep U.S. AI export controls. Proxy services provide access to restricted frontier&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/chinese-ai-proxy-services/\">The Shadow Market Behind China’s AI Model Distillation Boom</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Chainalysis Team"
     },
     {
       "source": "ESET WeLiveSecurity",
@@ -4579,15 +4498,6 @@
       "published": "2026-11-09T20:49:53+00:00",
       "summary": "",
       "author": ""
-    },
-    {
-      "source": "Chainalysis",
-      "category": "ransomware_ecrime_financial_crime",
-      "title": "Sanctioned Canadian Crypto OTCs Served Iran and Drug Cartels",
-      "link": "https://www.chainalysis.com/blog/ofac-canadian-otcs/",
-      "published": "2026-11-09T18:35:38+00:00",
-      "summary": "<p>Summary A group of Canadian OTCs have helped move millions for Iranian illicit financial networks: On Friday, OFAC designated eight&#8230;</p>\n<p>The post <a href=\"https://www.chainalysis.com/blog/ofac-canadian-otcs/\">Sanctioned Canadian Crypto OTCs Served Iran and Drug Cartels</a> appeared first on <a href=\"https://www.chainalysis.com\">Chainalysis</a>.</p>",
-      "author": "Chainalysis Team"
     },
     {
       "source": "Datadog Security Labs",
@@ -6626,6 +6536,15 @@
     {
       "source": "CrowdStrike",
       "category": "threat_research_primary",
+      "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+      "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+      "published": null,
+      "summary": "",
+      "author": "Counter Adversary Operations"
+    },
+    {
+      "source": "CrowdStrike",
+      "category": "threat_research_primary",
       "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
       "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
       "published": null,
@@ -6685,15 +6604,6 @@
       "published": null,
       "summary": "",
       "author": "Michael Devins"
-    },
-    {
-      "source": "CrowdStrike",
-      "category": "threat_research_primary",
-      "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
-      "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
-      "published": null,
-      "summary": "",
-      "author": "Anne Aarness - Chris Prall"
     }
   ]
 }
